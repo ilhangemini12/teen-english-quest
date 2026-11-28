@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-28T14:11:18.788200+00:00",
+  "updated_at": "2026-11-28T22:47:16.375828+00:00",
   "items": [
     {
       "key": "1fea3e68277476",
@@ -25,6 +25,19 @@
       "published": "2026-11-27T12:00:00+00:00",
       "image": "",
       "audio_url": "",
+      "transcript_url": ""
+    },
+    {
+      "key": "03155d87c1509d",
+      "source": "TED Talks Daily",
+      "category": "Podcast",
+      "emoji": "🎧",
+      "title": "Why thinking about death helps you live a better life | Alua Arthur (re-release)",
+      "summary": "As a death doula, or someone who supports dying people and their loved ones, Alua Arthur spends a lot of time thinking about the end of life. In a profound talk that examines our brief, perfectly human time…",
+      "url": "https://audiocollective.ted.com/",
+      "published": "2026-11-27T09:06:00+00:00",
+      "image": "",
+      "audio_url": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b05d6f557045eccfdcd6ecd/media.mp3",
       "transcript_url": ""
     },
     {
@@ -63,19 +76,6 @@
       "url": "https://www.teenvogue.com/story/best-gifts-for-gamers-according-to-video-game-enthusiasts",
       "published": "2026-11-25T16:35:14+00:00",
       "image": "https://assets.teenvogue.com/photos/6b06fbb0894c3df8f27b8e0f/master/pass/Gamer_Back%20Friday%20Gift%20guide.jpg",
-      "audio_url": "",
-      "transcript_url": ""
-    },
-    {
-      "key": "fa611b3e732271",
-      "source": "Teen Vogue",
-      "category": "Style & Trends",
-      "emoji": "✨",
-      "title": "All the Details Behind Lara Raj's 21st Birthday Makeup",
-      "summary": "Straight from her makeup artist Andrew Park!",
-      "url": "https://www.teenvogue.com/story/all-the-details-behind-lara-rajs-21st-birthday-makeup",
-      "published": "2026-11-25T14:54:12+00:00",
-      "image": "https://assets.teenvogue.com/photos/6b06ef516a434fb2f29ab965/master/pass/Photo%20Nov%2023%202026,%2000%2024%2005.jpg",
       "audio_url": "",
       "transcript_url": ""
     },
@@ -249,19 +249,6 @@
       "transcript_url": ""
     },
     {
-      "key": "481b4c5cce0f7c",
-      "source": "TED Talks Daily",
-      "category": "Podcast",
-      "emoji": "🎧",
-      "title": "Who should profit when AI comes to town? | Brian Janous",
-      "summary": "AI data centers are popping up across the US — and the people living next to them are increasingly upset. Brian Janous, whose company finds land for some of the biggest data centers, hears those objections…",
-      "url": "http://go.ted.com/BrianJanous",
-      "published": "2026-11-20T16:22:04+00:00",
-      "image": "",
-      "audio_url": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6afdeb0309ab149ef043dc8e/media.mp3",
-      "transcript_url": ""
-    },
-    {
       "key": "a20223533ccd7b",
       "source": "NASA Photojournal",
       "category": "Science & Tech",
@@ -271,6 +258,19 @@
       "url": "https://science.nasa.gov/photojournal/curiosity-spots-drifting-twilight-clouds/",
       "published": "2026-11-20T00:00:00+00:00",
       "image": "",
+      "audio_url": "",
+      "transcript_url": ""
+    },
+    {
+      "key": "d2da450a36d590",
+      "source": "Teen Vogue",
+      "category": "Style & Trends",
+      "emoji": "✨",
+      "title": "How Mckenna Grace Hid Braids in Her Hair for Hunger Games Fans to Find",
+      "summary": "Hairstylist Glen Coco shared all the deets.",
+      "url": "https://www.teenvogue.com/story/mckenna-grace-hid-braids-in-hair-for-hunger-games-fans-to-find",
+      "published": "2026-11-19T21:51:52+00:00",
+      "image": "https://assets.teenvogue.com/photos/6aff6e5806e4f08c23b01c4a/master/pass/2305471563",
       "audio_url": "",
       "transcript_url": ""
     },
