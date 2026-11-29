@@ -1,6 +1,19 @@
 {
-  "updated_at": "2026-11-28T22:47:16.375828+00:00",
+  "updated_at": "2026-11-29T14:13:31.096792+00:00",
   "items": [
+    {
+      "key": "e638d6ca3d207d",
+      "source": "TED Talks Daily",
+      "category": "Podcast",
+      "emoji": "🎧",
+      "title": "Sunday Pick: Does your job title even matter? with Gokul Rajaram | from WorkLife with Molly Graham",
+      "summary": "When you’re looking for a new job or reevaluating your position, it can feel like your job title is what determines your value at a company. But how much do titles really matter? According to Gokul Rajaram…",
+      "url": "https://audiocollective.ted.com/",
+      "published": "2026-11-29T09:00:00+00:00",
+      "image": "",
+      "audio_url": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b07193cc144bb032ec2f837/media.mp3",
+      "transcript_url": ""
+    },
     {
       "key": "1fea3e68277476",
       "source": "TED Talks Daily",
@@ -25,19 +38,6 @@
       "published": "2026-11-27T12:00:00+00:00",
       "image": "",
       "audio_url": "",
-      "transcript_url": ""
-    },
-    {
-      "key": "03155d87c1509d",
-      "source": "TED Talks Daily",
-      "category": "Podcast",
-      "emoji": "🎧",
-      "title": "Why thinking about death helps you live a better life | Alua Arthur (re-release)",
-      "summary": "As a death doula, or someone who supports dying people and their loved ones, Alua Arthur spends a lot of time thinking about the end of life. In a profound talk that examines our brief, perfectly human time…",
-      "url": "https://audiocollective.ted.com/",
-      "published": "2026-11-27T09:06:00+00:00",
-      "image": "",
-      "audio_url": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b05d6f557045eccfdcd6ecd/media.mp3",
       "transcript_url": ""
     },
     {
@@ -249,6 +249,19 @@
       "transcript_url": ""
     },
     {
+      "key": "ed6dcdb7e3fd06",
+      "source": "Smithsonian Arts & Culture",
+      "category": "Culture",
+      "emoji": "🎨",
+      "title": "These 15 Shots From the Smithsonian Magazine Photo Contest Capture Radiant Roses From All Angles and Colors",
+      "summary": "Respect the beauty of the stunning flower, which, as Shakespeare wrote, by any other name would smell as sweet",
+      "url": "https://www.smithsonianmag.com/arts-culture/these-15-shots-from-the-smithsonian-magazine-photo-contest-capture-radiant-roses-from-all-angles-and-colors-180989908/",
+      "published": "2026-11-20T12:00:00+00:00",
+      "image": "",
+      "audio_url": "",
+      "transcript_url": ""
+    },
+    {
       "key": "a20223533ccd7b",
       "source": "NASA Photojournal",
       "category": "Science & Tech",
@@ -400,19 +413,6 @@
       "summary": "The hemoglobin in humans’ blood is not the standard for all critters—and one group of Antarctic fish are the only vertebrates to not have red blood cells at all",
       "url": "https://www.smithsonianmag.com/science-nature/the-bloody-palette-of-the-animal-kingdom-goes-far-beyond-red-these-creatures-have-blood-that-runs-a-chilling-blue-bright-green-or-milky-white-180989752/",
       "published": "2026-10-30T11:30:00+00:00",
-      "image": "",
-      "audio_url": "",
-      "transcript_url": ""
-    },
-    {
-      "key": "466e1a66c33dfd",
-      "source": "Smithsonian Arts & Culture",
-      "category": "Culture",
-      "emoji": "🎨",
-      "title": "A Cult Grew Around the First Emperor of Rome in 27 B.C. A New Book Argues His Followers Might Have Created the Template for Christianity",
-      "summary": "Augustus was seen as a descendant of the gods who would go on to redefine authority. New research posits that his rule paved the way for Jesus",
-      "url": "https://www.smithsonianmag.com/arts-culture/cult-grew-around-first-emperor-rome-27-bce-new-book-argues-followers-created-template-christ-180989647/",
-      "published": "2026-10-29T13:00:00+00:00",
       "image": "",
       "audio_url": "",
       "transcript_url": ""
