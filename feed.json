@@ -1,17 +1,82 @@
 {
-  "updated_at": "2026-11-29T23:07:35.858641+00:00",
+  "updated_at": "2026-11-30T16:53:30.848750+00:00",
   "items": [
     {
-      "key": "e638d6ca3d207d",
+      "key": "26f813082cc385",
       "source": "TED Talks Daily",
       "category": "Podcast",
       "emoji": "🎧",
-      "title": "Sunday Pick: Does your job title even matter? with Gokul Rajaram | from WorkLife with Molly Graham",
-      "summary": "When you’re looking for a new job or reevaluating your position, it can feel like your job title is what determines your value at a company. But how much do titles really matter? According to Gokul Rajaram…",
-      "url": "https://audiocollective.ted.com/",
-      "published": "2026-11-29T09:00:00+00:00",
+      "title": "How to build a reputation that gets you job referrals | Stephen Oommen",
+      "summary": "In a job market where AI filters out resumes, floods hiring teams’ inboxes and makes it hard to tell who’s even real, a personal referral can go a long way. So how do you get one? Reputation expert Stephen…",
+      "url": "http://go.ted.com/StephenOommen",
+      "published": "2026-11-30T16:00:00+00:00",
       "image": "",
-      "audio_url": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b07193cc144bb032ec2f837/media.mp3",
+      "audio_url": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b0c7233f46394931a2704df/media.mp3",
+      "transcript_url": ""
+    },
+    {
+      "key": "197e608dd99b8a",
+      "source": "Teen Vogue",
+      "category": "Style & Trends",
+      "emoji": "✨",
+      "title": "Olive Young Cyber Monday Deals 2026: K-Beauty Approved by Hudson Williams, ATEEZ's Yeosang, & More",
+      "summary": "Here's how to unlock the deal.",
+      "url": "https://www.teenvogue.com/story/olive-young-cyber-monday-deals-hudson-williams-11-30-2026",
+      "published": "2026-11-30T14:39:59+00:00",
+      "image": "https://assets.teenvogue.com/photos/6b0d8a2f3093d22beccdceb0/master/pass/2266262620",
+      "audio_url": "",
+      "transcript_url": ""
+    },
+    {
+      "key": "1377305c1b8a30",
+      "source": "Teen Vogue",
+      "category": "Style & Trends",
+      "emoji": "✨",
+      "title": "The Summer I Turned Pretty Movie: Release Date, Cast, and Everything We Know So Far",
+      "summary": "Mark your calendars!",
+      "url": "https://www.teenvogue.com/story/the-summer-i-turned-pretty-movie-everything-you-need-to-know",
+      "published": "2026-11-30T14:17:12+00:00",
+      "image": "https://assets.teenvogue.com/photos/68cc2c0d1db577577eea0787/master/pass/%C2%A9AnthonyGhnassia-454.jpg",
+      "audio_url": "",
+      "transcript_url": ""
+    },
+    {
+      "key": "1cb2a5e200f84f",
+      "source": "Science News Explores",
+      "category": "Science & Tech",
+      "emoji": "🧪",
+      "title": "Our solar system may have gotten a big jump-start from magnetism",
+      "summary": "Roughly 4.5-billion-year-old meteorites reveal that a powerful magnetic field may have helped fuel our sun’s early growth and kick off the solar system.",
+      "url": "https://www.snexplores.org/article/magnetic-field-start-solar-system",
+      "published": "2026-11-30T11:30:00+00:00",
+      "image": "https://www.snexplores.org/wp-content/uploads/sites/3/2026/11/092126_KK_sunmagnetism_main.jpg?w=800",
+      "audio_url": "",
+      "transcript_url": ""
+    },
+    {
+      "key": "35deeb435528b2",
+      "source": "Science News Explores",
+      "category": "Science & Tech",
+      "emoji": "🧪",
+      "title": "Scientists Say: Allotrope",
+      "summary": "Diamonds are hard and glittery. Graphite is flaky and dark. Yet, both consist of pure carbon. The difference lies in how atoms are arranged.",
+      "url": "https://www.snexplores.org/article/scientists-say-allotrope-definition-pronunciation",
+      "published": "2026-11-30T11:30:00+00:00",
+      "image": "https://www.snexplores.org/wp-content/uploads/sites/3/2026/11/1440_SS_allotrope_feat.png?w=800",
+      "audio_url": "",
+      "transcript_url": ""
+    },
+    {
+      "key": "90005add9e6b66",
+      "source": "BBC Learning English Vocabulary",
+      "category": "British English",
+      "emoji": "🧠",
+      "title": "British and American English",
+      "summary": "Hear about differences and similarities in vocabulary from both sides of the Atlantic. Have you subscribed to our newsletter yet? Get a message from your favourite presenters as well as their weekly…",
+      "url": "http://www.bbc.co.uk/programmes/p0pqm32p",
+      "published": "2026-11-30T11:21:00+00:00",
+      "image": "",
+      "audio_url": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pqm1z3.mp3",
       "transcript_url": ""
     },
     {
@@ -37,19 +102,6 @@
       "url": "https://www.smithsonianmag.com/innovation/looking-for-a-gift-for-a-curious-kid-these-ten-stem-toys-make-engineering-fun-180989948/",
       "published": "2026-11-27T12:00:00+00:00",
       "image": "",
-      "audio_url": "",
-      "transcript_url": ""
-    },
-    {
-      "key": "844be74a5a46f0",
-      "source": "Teen Vogue",
-      "category": "Style & Trends",
-      "emoji": "✨",
-      "title": "The Best Black Friday Beauty Tool Deals: Shark FlexStyle, Wavytalk Thermal Brush, Therabody Wand, and More",
-      "summary": "Shark FlexStyle, Wavytalk Thermal Brush, Therabody Wand, and More.",
-      "url": "https://www.teenvogue.com/story/the-best-black-friday-beauty-tool-deals-shark-flexstyle-wavytalk-thermal-brush-therabody-wand-and-more",
-      "published": "2026-11-26T17:00:00+00:00",
-      "image": "https://assets.teenvogue.com/photos/6b0719efbf7d06a8e637a703/master/pass/Beauty_Gift%20Guides.jpg",
       "audio_url": "",
       "transcript_url": ""
     },
@@ -210,19 +262,6 @@
       "transcript_url": ""
     },
     {
-      "key": "f7cdaf48ed2dcc",
-      "source": "Science News Explores",
-      "category": "Science & Tech",
-      "emoji": "🧪",
-      "title": "Analyze This: Color might explain baboon’s link to Egyptian god",
-      "summary": "Ancient Egyptians might have linked hamadryas baboons with the moon god Thoth due to their silvery fur.",
-      "url": "https://www.snexplores.org/article/baboon-color-egyptian-moon-god",
-      "published": "2026-11-23T11:30:00+00:00",
-      "image": "https://www.snexplores.org/wp-content/uploads/sites/3/2026/11/1030_AT_Moon_baboon.jpg?w=800",
-      "audio_url": "",
-      "transcript_url": ""
-    },
-    {
       "key": "cab5e09a4092a0",
       "source": "BBC Learning English Vocabulary",
       "category": "British English",
@@ -271,19 +310,6 @@
       "url": "https://science.nasa.gov/photojournal/curiosity-spots-drifting-twilight-clouds/",
       "published": "2026-11-20T00:00:00+00:00",
       "image": "",
-      "audio_url": "",
-      "transcript_url": ""
-    },
-    {
-      "key": "d2da450a36d590",
-      "source": "Teen Vogue",
-      "category": "Style & Trends",
-      "emoji": "✨",
-      "title": "How Mckenna Grace Hid Braids in Her Hair for Hunger Games Fans to Find",
-      "summary": "Hairstylist Glen Coco shared all the deets.",
-      "url": "https://www.teenvogue.com/story/mckenna-grace-hid-braids-in-hair-for-hunger-games-fans-to-find",
-      "published": "2026-11-19T21:51:52+00:00",
-      "image": "https://assets.teenvogue.com/photos/6aff6e5806e4f08c23b01c4a/master/pass/2305471563",
       "audio_url": "",
       "transcript_url": ""
     },
@@ -353,19 +379,6 @@
       "transcript_url": ""
     },
     {
-      "key": "35478cb778fa89",
-      "source": "Science News Explores",
-      "category": "Science & Tech",
-      "emoji": "🧪",
-      "title": "How brain-eating amoebas may wriggle into someone’s brain",
-      "summary": "Naegleria amoebas are dogged explorers, especially in tight spaces. These behaviors might help these brain-eating microbes crawl into our heads.",
-      "url": "https://www.snexplores.org/article/how-brain-eating-amoebas-infect",
-      "published": "2026-11-13T11:30:00+00:00",
-      "image": "https://www.snexplores.org/wp-content/uploads/sites/3/2026/11/092326_MR_amoeba_main_rev.jpg?w=800",
-      "audio_url": "",
-      "transcript_url": ""
-    },
-    {
       "key": "19c4bd4893af97",
       "source": "BBC Learning English Conversations",
       "category": "British English",
@@ -402,19 +415,6 @@
       "published": "2026-11-03T10:27:00+00:00",
       "image": "",
       "audio_url": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pl0lbt.mp3",
-      "transcript_url": ""
-    },
-    {
-      "key": "cb83dc6ec42b07",
-      "source": "Smithsonian Science",
-      "category": "Science & Tech",
-      "emoji": "🔭",
-      "title": "The Bloody Palette of the Animal Kingdom Goes Far Beyond Red. These Creatures Have Blood That Runs a Chilling Blue, Bright Green or Milky White",
-      "summary": "The hemoglobin in humans’ blood is not the standard for all critters—and one group of Antarctic fish are the only vertebrates to not have red blood cells at all",
-      "url": "https://www.smithsonianmag.com/science-nature/the-bloody-palette-of-the-animal-kingdom-goes-far-beyond-red-these-creatures-have-blood-that-runs-a-chilling-blue-bright-green-or-milky-white-180989752/",
-      "published": "2026-10-30T11:30:00+00:00",
-      "image": "",
-      "audio_url": "",
       "transcript_url": ""
     },
     {
@@ -457,6 +457,19 @@
       "transcript_url": ""
     },
     {
+      "key": "e7b8c6c5e6698c",
+      "source": "Smithsonian Science",
+      "category": "Science & Tech",
+      "emoji": "🔭",
+      "title": "Green Sea Turtles Are Making a Remarkable Comeback on the Remote Aldabra Atoll and Around the World. But Their Recovery Is Far From Complete",
+      "summary": "One year after the species was reclassified from “endangered” to “least concern,” green turtles in the western Indian Ocean exemplify that return—and the subtleties a global designation can miss",
+      "url": "https://www.smithsonianmag.com/science-nature/green-sea-turtles-are-making-a-remarkable-comeback-on-the-remote-aldabra-atoll-and-around-the-world-but-their-recovery-is-far-from-complete-180989710/",
+      "published": "2026-10-21T19:00:00+00:00",
+      "image": "",
+      "audio_url": "",
+      "transcript_url": ""
+    },
+    {
       "key": "3974c7a46c616c",
       "source": "BBC Learning English Vocabulary",
       "category": "British English",
@@ -493,19 +506,6 @@
       "published": "2026-09-28T08:14:00+00:00",
       "image": "",
       "audio_url": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pctl9z.mp3",
-      "transcript_url": ""
-    },
-    {
-      "key": "a5b47db97899c8",
-      "source": "BBC Learning English Vocabulary",
-      "category": "British English",
-      "emoji": "🧠",
-      "title": "Strong adjectives",
-      "summary": "Terrified', 'fantastic', 'amazing' - learn how to use strong adjectives. Find Learning English Grammar: ✔️ https://www.bbc.co.uk/learningenglish/english/features/learning-english-grammar FIND BBC LEARNING…",
-      "url": "http://www.bbc.co.uk/programmes/p0pbpc7j",
-      "published": "2026-09-21T08:09:00+00:00",
-      "image": "",
-      "audio_url": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pbpc4m.mp3",
       "transcript_url": ""
     },
     {
