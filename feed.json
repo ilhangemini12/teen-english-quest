@@ -1,6 +1,45 @@
 {
-  "updated_at": "2026-12-02T14:25:50.584502+00:00",
+  "updated_at": "2026-12-03T18:48:54.079611+00:00",
   "items": [
+    {
+      "key": "e1af827ffd9979",
+      "source": "Teen Vogue",
+      "category": "Style & Trends",
+      "emoji": "✨",
+      "title": "Zendaya Is the Latest Celeb to Try the Triangle of Death Piercing Trend",
+      "summary": "Face gems go a long way.",
+      "url": "https://www.teenvogue.com/story/zendaya-triangle-of-death-piercing-trend-dune-part-three-premiere-12-3-2026",
+      "published": "2026-12-03T16:56:53+00:00",
+      "image": "https://assets.teenvogue.com/photos/6b118924591a023cfaa4af6b/master/pass/2307970182",
+      "audio_url": "",
+      "transcript_url": ""
+    },
+    {
+      "key": "399a1fb2c5fde0",
+      "source": "Science News Explores",
+      "category": "Science & Tech",
+      "emoji": "🧪",
+      "title": "KABOOM! How to study the science of explosions",
+      "summary": "Better understanding explosions' powerful bursts of energy could help protect people — and answer deep questions about the universe.",
+      "url": "https://www.snexplores.org/article/explosion-science",
+      "published": "2026-12-03T11:30:00+00:00",
+      "image": "https://www.snexplores.org/wp-content/uploads/sites/3/2026/12/1440_Kaboom_explosions_science_still.png?w=800",
+      "audio_url": "",
+      "transcript_url": ""
+    },
+    {
+      "key": "79c560d5967399",
+      "source": "BBC 6 Minute English",
+      "category": "British English",
+      "emoji": "🇬🇧",
+      "title": "Is ignoring someone ever OK?",
+      "summary": "Imagine the situation… you go on a first date with someone and everything seems like it went quite well. You say you'll see each other again and you send a message trying to arrange a second date. But…",
+      "url": "http://www.bbc.co.uk/programmes/p0pr6jv8",
+      "published": "2026-12-03T09:58:00+00:00",
+      "image": "",
+      "audio_url": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pr6j7k.mp3",
+      "transcript_url": ""
+    },
     {
       "key": "fcd3b2ac6f1575",
       "source": "BBC Learning English Vocabulary",
@@ -158,32 +197,6 @@
       "transcript_url": ""
     },
     {
-      "key": "35deeb435528b2",
-      "source": "Science News Explores",
-      "category": "Science & Tech",
-      "emoji": "🧪",
-      "title": "Scientists Say: Allotrope",
-      "summary": "Diamonds are hard and glittery. Graphite is flaky and dark. Yet, both consist of pure carbon. The difference lies in how atoms are arranged.",
-      "url": "https://www.snexplores.org/article/scientists-say-allotrope-definition-pronunciation",
-      "published": "2026-11-30T11:30:00+00:00",
-      "image": "https://www.snexplores.org/wp-content/uploads/sites/3/2026/11/1440_SS_allotrope_feat.png?w=800",
-      "audio_url": "",
-      "transcript_url": ""
-    },
-    {
-      "key": "90005add9e6b66",
-      "source": "BBC Learning English Vocabulary",
-      "category": "British English",
-      "emoji": "🧠",
-      "title": "British and American English",
-      "summary": "Hear about differences and similarities in vocabulary from both sides of the Atlantic. Have you subscribed to our newsletter yet? Get a message from your favourite presenters as well as their weekly…",
-      "url": "http://www.bbc.co.uk/programmes/p0pqm32p",
-      "published": "2026-11-30T11:21:00+00:00",
-      "image": "",
-      "audio_url": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pqm1z3.mp3",
-      "transcript_url": ""
-    },
-    {
       "key": "1fea3e68277476",
       "source": "TED Talks Daily",
       "category": "Podcast",
@@ -223,32 +236,6 @@
       "transcript_url": ""
     },
     {
-      "key": "5fece54cb5d8c4",
-      "source": "Teen Vogue",
-      "category": "Style & Trends",
-      "emoji": "✨",
-      "title": "29 Best Gifts for Gamers, According to Video Game Enthusiasts",
-      "summary": "From accessories to budget picks and splurges, these are the best gifts for the gamers in your life.",
-      "url": "https://www.teenvogue.com/story/best-gifts-for-gamers-according-to-video-game-enthusiasts",
-      "published": "2026-11-25T16:35:14+00:00",
-      "image": "https://assets.teenvogue.com/photos/6b06fbb0894c3df8f27b8e0f/master/pass/Gamer_Back%20Friday%20Gift%20guide.jpg",
-      "audio_url": "",
-      "transcript_url": ""
-    },
-    {
-      "key": "a1a4975305ee6f",
-      "source": "Smithsonian Arts & Culture",
-      "category": "Culture",
-      "emoji": "🎨",
-      "title": "The Ten Best Books About Food of 2026",
-      "summary": "Food can provide comfort, and so can cookbooks and food-related memoirs—especially this batch, many of which explore how food can be a salve for mental health",
-      "url": "https://www.smithsonianmag.com/arts-culture/the-ten-best-books-about-food-of-2026-180989914/",
-      "published": "2026-11-25T13:45:33+00:00",
-      "image": "",
-      "audio_url": "",
-      "transcript_url": ""
-    },
-    {
       "key": "5db5b8d8c6786b",
       "source": "Teen Vogue",
       "category": "Style & Trends",
@@ -258,19 +245,6 @@
       "url": "https://www.teenvogue.com/story/native-american-movies-tv-shows-indigenous-history-culture-thanksgiving",
       "published": "2026-11-25T12:00:00+00:00",
       "image": "https://assets.teenvogue.com/photos/68014b888c4137ed55044f49/master/pass/North_of_North_n_S1_E6_00_00_19_02R.jpg",
-      "audio_url": "",
-      "transcript_url": ""
-    },
-    {
-      "key": "adb66737ab0874",
-      "source": "Science News Explores",
-      "category": "Science & Tech",
-      "emoji": "🧪",
-      "title": "Insects once had 24 legs",
-      "summary": "A many-legged creature from long ago helps fill a major gap in the fossil record — and hints at how today’s insects ended up with just six legs.",
-      "url": "https://www.snexplores.org/article/insects-had-24-legs",
-      "published": "2026-11-25T11:30:00+00:00",
-      "image": "https://www.snexplores.org/wp-content/uploads/sites/3/2026/11/082526_ED_insectfossil_main.jpg?w=800",
       "audio_url": "",
       "transcript_url": ""
     },
@@ -297,6 +271,19 @@
       "url": "https://www.smithsonianmag.com/science-nature/the-six-biggest-takeaways-from-cop31-which-ended-without-an-agreement-after-talks-broke-down-180989933/",
       "published": "2026-11-24T17:35:08+00:00",
       "image": "",
+      "audio_url": "",
+      "transcript_url": ""
+    },
+    {
+      "key": "98190b3a671806",
+      "source": "Science News Explores",
+      "category": "Science & Tech",
+      "emoji": "🧪",
+      "title": "Meet the first new living cat species described in more than a century",
+      "summary": "Genetic tests on two of these teeny tiger cats, found in Bolivia, show they constitute a new species. They add a new branch to the feline family tree.",
+      "url": "https://www.snexplores.org/article/new-living-cat-species",
+      "published": "2026-11-24T11:30:00+00:00",
+      "image": "https://www.snexplores.org/wp-content/uploads/sites/3/2026/11/092326_MR_newcat_main.jpg?w=800",
       "audio_url": "",
       "transcript_url": ""
     },
@@ -340,16 +327,16 @@
       "transcript_url": ""
     },
     {
-      "key": "9ae50d73e3d549",
-      "source": "BBC Learning English Conversations",
-      "category": "British English",
-      "emoji": "💬",
-      "title": "The English We Speak: In for a treat",
-      "summary": "This expression is about experiencing something enjoyable. Get your free transcript of this episode so you can read along here:…",
-      "url": "http://www.bbc.co.uk/programmes/p0pndtpr",
-      "published": "2026-11-17T12:21:00+00:00",
+      "key": "3e84b6d925fba6",
+      "source": "Smithsonian Arts & Culture",
+      "category": "Culture",
+      "emoji": "🎨",
+      "title": "The Intricate Textile Designs of William Morris Bring Into Conflict the Concepts of Art and Accessibility",
+      "summary": "The 19th-century craftsman extolled the universal right to beauty. The problem was that his handmade items were necessarily expensive",
+      "url": "https://www.smithsonianmag.com/arts-culture/intricate-textile-designs-william-morris-bring-conflict-concepts-art-accessibility-180989837/",
+      "published": "2026-11-16T15:00:00+00:00",
       "image": "",
-      "audio_url": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pndt26.mp3",
+      "audio_url": "",
       "transcript_url": ""
     },
     {
@@ -506,6 +493,19 @@
       "published": "2026-09-28T08:14:00+00:00",
       "image": "",
       "audio_url": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pctl9z.mp3",
+      "transcript_url": ""
+    },
+    {
+      "key": "a5b47db97899c8",
+      "source": "BBC Learning English Vocabulary",
+      "category": "British English",
+      "emoji": "🧠",
+      "title": "Strong adjectives",
+      "summary": "Terrified', 'fantastic', 'amazing' - learn how to use strong adjectives. Find Learning English Grammar: ✔️ https://www.bbc.co.uk/learningenglish/english/features/learning-english-grammar FIND BBC LEARNING…",
+      "url": "http://www.bbc.co.uk/programmes/p0pbpc7j",
+      "published": "2026-09-21T08:09:00+00:00",
+      "image": "",
+      "audio_url": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pbpc4m.mp3",
       "transcript_url": ""
     },
     {
