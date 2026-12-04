@@ -1,6 +1,45 @@
 {
-  "updated_at": "2026-12-03T18:48:54.079611+00:00",
+  "updated_at": "2026-12-04T14:00:15.860090+00:00",
   "items": [
+    {
+      "key": "35066af8eba49c",
+      "source": "Smithsonian Arts & Culture",
+      "category": "Culture",
+      "emoji": "🎨",
+      "title": "The Ten Best Photography Books of 2026",
+      "summary": "Our favorite titles this year stretch our understanding of the human experience",
+      "url": "https://www.smithsonianmag.com/arts-culture/the-ten-best-photography-books-of-2026-180989904/",
+      "published": "2026-12-04T13:00:00+00:00",
+      "image": "",
+      "audio_url": "",
+      "transcript_url": ""
+    },
+    {
+      "key": "04b4b4ea8345c6",
+      "source": "Science News Explores",
+      "category": "Science & Tech",
+      "emoji": "🧪",
+      "title": "Scorpion hairs inspired a device that detects breathing problems",
+      "summary": "By copying the ultrasensitive hairs that help scorpions hunt in darkness, this sensor can pick up signs of lung disease from a single breath.",
+      "url": "https://www.snexplores.org/article/scorpion-hair-detect-breathing-problems",
+      "published": "2026-12-04T11:30:00+00:00",
+      "image": "https://www.snexplores.org/wp-content/uploads/sites/3/2026/12/1030_scorpion_hair_sensors_feat.jpg?w=800",
+      "audio_url": "",
+      "transcript_url": ""
+    },
+    {
+      "key": "e73d34ef019a56",
+      "source": "Teen Vogue",
+      "category": "Style & Trends",
+      "emoji": "✨",
+      "title": "Is Spotify Wrapped the Perfect Time to Shoot Your Shot?",
+      "summary": "Whether you’re swiping up on stories or showing off your music taste, Spotify Wrapped is a key opportunity in modern day dating.",
+      "url": "https://www.teenvogue.com/story/is-spotify-wrapped-the-perfect-time-to-shoot-your-shot",
+      "published": "2026-12-03T20:58:53+00:00",
+      "image": "https://assets.teenvogue.com/photos/6b11d62fa68bab7152f89afd/master/pass/Spotify_26W_PR_MinutesListened.jpg",
+      "audio_url": "",
+      "transcript_url": ""
+    },
     {
       "key": "e1af827ffd9979",
       "source": "Teen Vogue",
@@ -236,19 +275,6 @@
       "transcript_url": ""
     },
     {
-      "key": "5db5b8d8c6786b",
-      "source": "Teen Vogue",
-      "category": "Style & Trends",
-      "emoji": "✨",
-      "title": "24 Native American Movies & TV Shows to Watch During Native American History Month and Beyond",
-      "summary": "Check out these movies, documentaries and shows that bring us more authentic, honest depictions of Indigenous communities, all year round.",
-      "url": "https://www.teenvogue.com/story/native-american-movies-tv-shows-indigenous-history-culture-thanksgiving",
-      "published": "2026-11-25T12:00:00+00:00",
-      "image": "https://assets.teenvogue.com/photos/68014b888c4137ed55044f49/master/pass/North_of_North_n_S1_E6_00_00_19_02R.jpg",
-      "audio_url": "",
-      "transcript_url": ""
-    },
-    {
       "key": "10f6541e7939ec",
       "source": "TED Talks Daily",
       "category": "Podcast",
@@ -271,19 +297,6 @@
       "url": "https://www.smithsonianmag.com/science-nature/the-six-biggest-takeaways-from-cop31-which-ended-without-an-agreement-after-talks-broke-down-180989933/",
       "published": "2026-11-24T17:35:08+00:00",
       "image": "",
-      "audio_url": "",
-      "transcript_url": ""
-    },
-    {
-      "key": "98190b3a671806",
-      "source": "Science News Explores",
-      "category": "Science & Tech",
-      "emoji": "🧪",
-      "title": "Meet the first new living cat species described in more than a century",
-      "summary": "Genetic tests on two of these teeny tiger cats, found in Bolivia, show they constitute a new species. They add a new branch to the feline family tree.",
-      "url": "https://www.snexplores.org/article/new-living-cat-species",
-      "published": "2026-11-24T11:30:00+00:00",
-      "image": "https://www.snexplores.org/wp-content/uploads/sites/3/2026/11/092326_MR_newcat_main.jpg?w=800",
       "audio_url": "",
       "transcript_url": ""
     },
@@ -327,16 +340,16 @@
       "transcript_url": ""
     },
     {
-      "key": "3e84b6d925fba6",
-      "source": "Smithsonian Arts & Culture",
-      "category": "Culture",
-      "emoji": "🎨",
-      "title": "The Intricate Textile Designs of William Morris Bring Into Conflict the Concepts of Art and Accessibility",
-      "summary": "The 19th-century craftsman extolled the universal right to beauty. The problem was that his handmade items were necessarily expensive",
-      "url": "https://www.smithsonianmag.com/arts-culture/intricate-textile-designs-william-morris-bring-conflict-concepts-art-accessibility-180989837/",
-      "published": "2026-11-16T15:00:00+00:00",
+      "key": "9ae50d73e3d549",
+      "source": "BBC Learning English Conversations",
+      "category": "British English",
+      "emoji": "💬",
+      "title": "The English We Speak: In for a treat",
+      "summary": "This expression is about experiencing something enjoyable. Get your free transcript of this episode so you can read along here:…",
+      "url": "http://www.bbc.co.uk/programmes/p0pndtpr",
+      "published": "2026-11-17T12:21:00+00:00",
       "image": "",
-      "audio_url": "",
+      "audio_url": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pndt26.mp3",
       "transcript_url": ""
     },
     {
@@ -402,19 +415,6 @@
       "published": "2026-11-06T12:30:00+00:00",
       "image": "",
       "audio_url": "",
-      "transcript_url": ""
-    },
-    {
-      "key": "714ac9d7f5983d",
-      "source": "BBC Learning English Conversations",
-      "category": "British English",
-      "emoji": "💬",
-      "title": "The English We Speak: Here for it",
-      "summary": "Here for what exactly? Learn how to show your support for something with this expression Get a free transcript for this episode:…",
-      "url": "http://www.bbc.co.uk/programmes/p0pl0nm4",
-      "published": "2026-11-03T10:27:00+00:00",
-      "image": "",
-      "audio_url": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pl0lbt.mp3",
       "transcript_url": ""
     },
     {
