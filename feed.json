@@ -1,6 +1,19 @@
 {
-  "updated_at": "2026-12-05T14:20:17.466835+00:00",
+  "updated_at": "2026-12-05T23:15:27.525942+00:00",
   "items": [
+    {
+      "key": "f75a068e763377",
+      "source": "TED Talks Daily",
+      "category": "Podcast",
+      "emoji": "🎧",
+      "title": "AI broke cybersecurity — can it fix it? | Mikko Hypponen",
+      "summary": "Cybersecurity researcher Mikko Hypponen saw AI’s hacking skills coming years before his peers believed him. In a year when rogue AI agents have broken out of their sandboxes and even hacked crypto…",
+      "url": "http://go.ted.com/mikkohypponen",
+      "published": "2026-12-05T16:00:00+00:00",
+      "image": "",
+      "audio_url": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b1190cc2f8918f6df4f7e94/media.mp3",
+      "transcript_url": ""
+    },
     {
       "key": "7a515a5bb8e101",
       "source": "Teen Vogue",
@@ -236,19 +249,6 @@
       "transcript_url": ""
     },
     {
-      "key": "1fea3e68277476",
-      "source": "TED Talks Daily",
-      "category": "Podcast",
-      "emoji": "🎧",
-      "title": "How to weave a cultural legacy through storytelling | Cohen Bradley (re-release)",
-      "summary": "\"I think of legacy as the weaving together of our stories passed on as a whole,\" says Haida storyteller Cohen Bradley. Highlighting the significance of potlatch ceremonies (or gift-giving feasts) and other…",
-      "url": "https://audiocollective.ted.com/",
-      "published": "2026-11-28T09:00:00+00:00",
-      "image": "",
-      "audio_url": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b0714d75f5f2316633ac0c8/media.mp3",
-      "transcript_url": ""
-    },
-    {
       "key": "b12a96c24c26b9",
       "source": "Smithsonian Innovation",
       "category": "Science & Tech",
@@ -457,6 +457,19 @@
       "transcript_url": ""
     },
     {
+      "key": "e7b8c6c5e6698c",
+      "source": "Smithsonian Science",
+      "category": "Science & Tech",
+      "emoji": "🔭",
+      "title": "Green Sea Turtles Are Making a Remarkable Comeback on the Remote Aldabra Atoll and Around the World. But Their Recovery Is Far From Complete",
+      "summary": "One year after the species was reclassified from “endangered” to “least concern,” green turtles in the western Indian Ocean exemplify that return—and the subtleties a global designation can miss",
+      "url": "https://www.smithsonianmag.com/science-nature/green-sea-turtles-are-making-a-remarkable-comeback-on-the-remote-aldabra-atoll-and-around-the-world-but-their-recovery-is-far-from-complete-180989710/",
+      "published": "2026-10-21T19:00:00+00:00",
+      "image": "",
+      "audio_url": "",
+      "transcript_url": ""
+    },
+    {
       "key": "3974c7a46c616c",
       "source": "BBC Learning English Vocabulary",
       "category": "British English",
@@ -467,19 +480,6 @@
       "published": "2026-10-19T08:17:00+00:00",
       "image": "",
       "audio_url": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0phfw80.mp3",
-      "transcript_url": ""
-    },
-    {
-      "key": "22200bbbf60871",
-      "source": "Smithsonian Innovation",
-      "category": "Science & Tech",
-      "emoji": "💡",
-      "title": "This Lollipop Could Help Blind Women Independently Detect Pregnancy",
-      "summary": "Design student Sneha Rao is developing Tact, an edible pregnancy test that allows people with vision impairment to feel its results on their tongues",
-      "url": "https://www.smithsonianmag.com/innovation/this-lollipop-could-help-blind-women-independently-detect-pregnancy-180989608/",
-      "published": "2026-10-06T18:14:23+00:00",
-      "image": "",
-      "audio_url": "",
       "transcript_url": ""
     },
     {
