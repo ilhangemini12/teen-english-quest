@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T14:24:04.112030+00:00",
+  "updated_at": "2026-12-06T23:20:08.397070+00:00",
   "items": [
     {
       "key": "5e5d26506b3deb",
@@ -76,19 +76,6 @@
       "url": "https://www.teenvogue.com/story/is-spotify-wrapped-the-perfect-time-to-shoot-your-shot",
       "published": "2026-12-03T20:58:53+00:00",
       "image": "https://assets.teenvogue.com/photos/6b11d62fa68bab7152f89afd/master/pass/Spotify_26W_PR_MinutesListened.jpg",
-      "audio_url": "",
-      "transcript_url": ""
-    },
-    {
-      "key": "e1af827ffd9979",
-      "source": "Teen Vogue",
-      "category": "Style & Trends",
-      "emoji": "✨",
-      "title": "Zendaya Is the Latest Celeb to Try the Triangle of Death Piercing Trend",
-      "summary": "Face gems go a long way.",
-      "url": "https://www.teenvogue.com/story/zendaya-triangle-of-death-piercing-trend-dune-part-three-premiere-12-3-2026",
-      "published": "2026-12-03T16:56:53+00:00",
-      "image": "https://assets.teenvogue.com/photos/6b118924591a023cfaa4af6b/master/pass/2307970182",
       "audio_url": "",
       "transcript_url": ""
     },
@@ -272,6 +259,19 @@
       "published": "2026-11-26T09:31:00+00:00",
       "image": "",
       "audio_url": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0ppzxv4.mp3",
+      "transcript_url": ""
+    },
+    {
+      "key": "5fece54cb5d8c4",
+      "source": "Teen Vogue",
+      "category": "Style & Trends",
+      "emoji": "✨",
+      "title": "29 Best Gifts for Gamers, According to Video Game Enthusiasts",
+      "summary": "From accessories to budget picks and splurges, these are the best gifts for the gamers in your life.",
+      "url": "https://www.teenvogue.com/story/best-gifts-for-gamers-according-to-video-game-enthusiasts",
+      "published": "2026-11-25T16:35:14+00:00",
+      "image": "https://assets.teenvogue.com/photos/6b06fbb0894c3df8f27b8e0f/master/pass/Gamer_Back%20Friday%20Gift%20guide.jpg",
+      "audio_url": "",
       "transcript_url": ""
     },
     {
