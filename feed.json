@@ -1,6 +1,19 @@
 {
-  "updated_at": "2026-12-05T23:15:27.525942+00:00",
+  "updated_at": "2026-12-06T14:24:04.112030+00:00",
   "items": [
+    {
+      "key": "5e5d26506b3deb",
+      "source": "TED Talks Daily",
+      "category": "Podcast",
+      "emoji": "🎧",
+      "title": "Sunday Pick: Laverne Cox | from Design Matters",
+      "summary": "Laverne Cox—best known for her groundbreaking role as Sophia Burset on Orange Is the New Black—is an Emmy-winning actor, producer, advocate, and one of the defining cultural figures of our time. She joins…",
+      "url": "http://ted.com/podcasts",
+      "published": "2026-12-06T07:00:00+00:00",
+      "image": "",
+      "audio_url": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b12e2b6aaf674b16b9e61cf/media.mp3",
+      "transcript_url": ""
+    },
     {
       "key": "f75a068e763377",
       "source": "TED Talks Daily",
@@ -25,19 +38,6 @@
       "published": "2026-12-04T18:06:54+00:00",
       "image": "https://assets.teenvogue.com/photos/6b12d0377f3fa56285277718/master/pass/2307547147",
       "audio_url": "",
-      "transcript_url": ""
-    },
-    {
-      "key": "e56895f3db5381",
-      "source": "TED Talks Daily",
-      "category": "Podcast",
-      "emoji": "🎧",
-      "title": "A comedian's plan to break out of the algorithm | George Civeris",
-      "summary": "In this quick-witted performance, comedian George Civeris offers his take on fixing American politics, breaking out of niche internet subcultures and getting back on the same page with your neighbors.…",
-      "url": "http://go.ted.com/georgeciveris",
-      "published": "2026-12-04T16:00:00+00:00",
-      "image": "",
-      "audio_url": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b1091f57b71704ba0f0eb9e/media.mp3",
       "transcript_url": ""
     },
     {
