@@ -1,6 +1,58 @@
 {
-  "updated_at": "2026-12-06T23:20:08.397070+00:00",
+  "updated_at": "2026-12-07T16:58:02.155603+00:00",
   "items": [
+    {
+      "key": "1a6f7688396df4",
+      "source": "TED Talks Daily",
+      "category": "Podcast",
+      "emoji": "🎧",
+      "title": "Ethereum's cofounder on the future of crypto and AI | Vitalik Buterin",
+      "summary": "In 2015, Vitalik Buterin cofounded Ethereum, one of the world's largest cryptocurrency networks — but he says it was never just about money. In conversation with social technologist Divya Siddarth, he…",
+      "url": "http://go.ted.com/vitalikbuterin",
+      "published": "2026-12-07T16:00:00+00:00",
+      "image": "",
+      "audio_url": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b13167c10471f761a80409c/media.mp3",
+      "transcript_url": ""
+    },
+    {
+      "key": "cf508fea31745c",
+      "source": "Science News Explores",
+      "category": "Science & Tech",
+      "emoji": "🧪",
+      "title": "AI players team up and defeat Minecraft’s Ender Dragon",
+      "summary": "The AI t played for more than 27 hours, dying 605 times. Researchers watched the bots’ collaboration to understand how they might solve real-world problems.",
+      "url": "https://www.snexplores.org/article/ai-defeats-minecraft-ender-dragon",
+      "published": "2026-12-07T11:30:00+00:00",
+      "image": "https://www.snexplores.org/wp-content/uploads/sites/3/2026/12/1440_AI_beats_Minecraft_portal_feat.jpg?w=800",
+      "audio_url": "",
+      "transcript_url": ""
+    },
+    {
+      "key": "8dc31772be5d62",
+      "source": "Science News Explores",
+      "category": "Science & Tech",
+      "emoji": "🧪",
+      "title": "Scientists Say: Buoyancy",
+      "summary": "Push a beach ball underwater and release it to see this upward force in motion.",
+      "url": "https://www.snexplores.org/article/scientists-say-buoyancy-definition-pronunciation",
+      "published": "2026-12-07T11:30:00+00:00",
+      "image": "https://www.snexplores.org/wp-content/uploads/sites/3/2026/12/1440_SS_buoyancy_feat.png?w=800",
+      "audio_url": "",
+      "transcript_url": ""
+    },
+    {
+      "key": "f3469fc17711a7",
+      "source": "BBC Learning English Vocabulary",
+      "category": "British English",
+      "emoji": "🧠",
+      "title": "Pronouncing verbs and nouns",
+      "summary": "'Increase' can be a noun or a verb and they aren't pronounced the same way... Get a message from your favourite presenters as well as their weekly highlights with programmes to help you improve. Sign up…",
+      "url": "http://www.bbc.co.uk/programmes/p0prwvpl",
+      "published": "2026-12-07T09:13:00+00:00",
+      "image": "",
+      "audio_url": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0prwmfr.mp3",
+      "transcript_url": ""
+    },
     {
       "key": "5e5d26506b3deb",
       "source": "TED Talks Daily",
@@ -50,19 +102,6 @@
       "url": "https://www.smithsonianmag.com/arts-culture/the-ten-best-photography-books-of-2026-180989904/",
       "published": "2026-12-04T13:00:00+00:00",
       "image": "",
-      "audio_url": "",
-      "transcript_url": ""
-    },
-    {
-      "key": "04b4b4ea8345c6",
-      "source": "Science News Explores",
-      "category": "Science & Tech",
-      "emoji": "🧪",
-      "title": "Scorpion hairs inspired a device that detects breathing problems",
-      "summary": "By copying the ultrasensitive hairs that help scorpions hunt in darkness, this sensor can pick up signs of lung disease from a single breath.",
-      "url": "https://www.snexplores.org/article/scorpion-hair-detect-breathing-problems",
-      "published": "2026-12-04T11:30:00+00:00",
-      "image": "https://www.snexplores.org/wp-content/uploads/sites/3/2026/12/1030_scorpion_hair_sensors_feat.jpg?w=800",
       "audio_url": "",
       "transcript_url": ""
     },
@@ -197,19 +236,6 @@
       "transcript_url": ""
     },
     {
-      "key": "26f813082cc385",
-      "source": "TED Talks Daily",
-      "category": "Podcast",
-      "emoji": "🎧",
-      "title": "How to build a reputation that gets you job referrals | Stephen Oommen",
-      "summary": "In a job market where AI filters out resumes, floods hiring teams’ inboxes and makes it hard to tell who’s even real, a personal referral can go a long way. So how do you get one? Reputation expert Stephen…",
-      "url": "http://go.ted.com/StephenOommen",
-      "published": "2026-11-30T16:00:00+00:00",
-      "image": "",
-      "audio_url": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b0c7233f46394931a2704df/media.mp3",
-      "transcript_url": ""
-    },
-    {
       "key": "1377305c1b8a30",
       "source": "Teen Vogue",
       "category": "Style & Trends",
@@ -219,19 +245,6 @@
       "url": "https://www.teenvogue.com/story/the-summer-i-turned-pretty-movie-everything-you-need-to-know",
       "published": "2026-11-30T14:17:12+00:00",
       "image": "https://assets.teenvogue.com/photos/68cc2c0d1db577577eea0787/master/pass/%C2%A9AnthonyGhnassia-454.jpg",
-      "audio_url": "",
-      "transcript_url": ""
-    },
-    {
-      "key": "1cb2a5e200f84f",
-      "source": "Science News Explores",
-      "category": "Science & Tech",
-      "emoji": "🧪",
-      "title": "Our solar system may have gotten a big jump-start from magnetism",
-      "summary": "Roughly 4.5-billion-year-old meteorites reveal that a powerful magnetic field may have helped fuel our sun’s early growth and kick off the solar system.",
-      "url": "https://www.snexplores.org/article/magnetic-field-start-solar-system",
-      "published": "2026-11-30T11:30:00+00:00",
-      "image": "https://www.snexplores.org/wp-content/uploads/sites/3/2026/11/092126_KK_sunmagnetism_main.jpg?w=800",
       "audio_url": "",
       "transcript_url": ""
     },
@@ -493,19 +506,6 @@
       "published": "2026-09-28T08:14:00+00:00",
       "image": "",
       "audio_url": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pctl9z.mp3",
-      "transcript_url": ""
-    },
-    {
-      "key": "a5b47db97899c8",
-      "source": "BBC Learning English Vocabulary",
-      "category": "British English",
-      "emoji": "🧠",
-      "title": "Strong adjectives",
-      "summary": "Terrified', 'fantastic', 'amazing' - learn how to use strong adjectives. Find Learning English Grammar: ✔️ https://www.bbc.co.uk/learningenglish/english/features/learning-english-grammar FIND BBC LEARNING…",
-      "url": "http://www.bbc.co.uk/programmes/p0pbpc7j",
-      "published": "2026-09-21T08:09:00+00:00",
-      "image": "",
-      "audio_url": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pbpc4m.mp3",
       "transcript_url": ""
     },
     {
