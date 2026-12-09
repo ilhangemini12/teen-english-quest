@@ -1,6 +1,97 @@
 {
-  "updated_at": "2026-12-09T02:36:36.526055+00:00",
+  "updated_at": "2026-12-09T18:56:23.903688+00:00",
   "items": [
+    {
+      "key": "8aa4a8d644403a",
+      "source": "Smithsonian Arts & Culture",
+      "category": "Culture",
+      "emoji": "🎨",
+      "title": "Clouds Have Inspired Great Artists for Centuries. This Photographer Turned His Snapshots of Them Into Stunning Self-Portraits",
+      "summary": "\"Chasing Clouds\" at the Metropolitan Museum of Art brings together a group of pictures from Alfred Stieglitz's \"Equivalents\" series. The display underscores the abstract power of the skies",
+      "url": "https://www.smithsonianmag.com/arts-culture/clouds-have-inspired-great-artists-for-centuries-this-photographer-turned-his-snapshots-of-them-into-stunning-self-portraits-180990009/",
+      "published": "2026-12-09T18:22:12+00:00",
+      "image": "",
+      "audio_url": "",
+      "transcript_url": ""
+    },
+    {
+      "key": "eec8c93227c03d",
+      "source": "TED Talks Daily",
+      "category": "Podcast",
+      "emoji": "🎧",
+      "title": "How AI agents could change online shopping | Tom Gruber",
+      "summary": "The world of e-commerce is full of algorithms and advertisements designed to trick you into buying things you probably don’t need. What if there’s another way? Computer scientist Tom Gruber reimagines the…",
+      "url": "http://go.ted.com/tomgruber26",
+      "published": "2026-12-09T16:00:00+00:00",
+      "image": "",
+      "audio_url": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b16e7bd427ef08c9a51d6f4/media.mp3",
+      "transcript_url": ""
+    },
+    {
+      "key": "c1773d3fe45ee4",
+      "source": "Teen Vogue",
+      "category": "Style & Trends",
+      "emoji": "✨",
+      "title": "North West Just Debuted New Dramatic Ombré Hair for Winter",
+      "summary": "Icy era incoming.",
+      "url": "https://www.teenvogue.com/story/north-west-dramatic-ombre-hair-ice-princess-winter-look-12-9-2026",
+      "published": "2026-12-09T15:49:32+00:00",
+      "image": "https://assets.teenvogue.com/photos/6b196ff0bd25017bde9bdf1b/master/pass/2303128782",
+      "audio_url": "",
+      "transcript_url": ""
+    },
+    {
+      "key": "0f54ffe9476733",
+      "source": "Teen Vogue",
+      "category": "Style & Trends",
+      "emoji": "✨",
+      "title": "Krillion, Gen Z’s New Favorite Trivia Game, is a Balm for AI Fatigue",
+      "summary": "Are you one in a Krillion?",
+      "url": "https://www.teenvogue.com/story/krillion-gen-z-new-favorite-trivia-game-is-a-balm-for-ai-fatigue",
+      "published": "2026-12-09T14:00:00+00:00",
+      "image": "https://assets.teenvogue.com/photos/6b1835fb026f489d38b0a822/master/pass/krilion.jpg",
+      "audio_url": "",
+      "transcript_url": ""
+    },
+    {
+      "key": "01692b678ccbfb",
+      "source": "BBC Learning English Vocabulary",
+      "category": "British English",
+      "emoji": "🧠",
+      "title": "English in a Minute: Four meanings of 'post'",
+      "summary": "You might already know what 'post' means – it's the letters and parcels that you receive in the mail. But do you know these four other meanings? Get to know the word 'post' with Georgie! TRANSCRIPT Find a…",
+      "url": "http://www.bbc.co.uk/programmes/p0ppltxw",
+      "published": "2026-12-09T14:00:00+00:00",
+      "image": "",
+      "audio_url": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0ppls22.mp3",
+      "transcript_url": ""
+    },
+    {
+      "key": "956d36e59a7ada",
+      "source": "NASA Photojournal",
+      "category": "Science & Tech",
+      "emoji": "🌌",
+      "title": "NASA’s Europa Clipper Spotted by Palomar Observatory Hale Telescope",
+      "summary": "Description NASA’s Europa Clipper was spotted after its Dec. 3, 2026, Earth flyby, when the spacecraft used our home planet’s gravity to alter its trajectory and increase velocity on its way to the Jupiter…",
+      "url": "https://science.nasa.gov/missions/europa-clipper/nasas-europa-clipper-spotted-by-palomar-observatory-hale-telescope/",
+      "published": "2026-12-09T00:00:00+00:00",
+      "image": "",
+      "audio_url": "",
+      "transcript_url": ""
+    },
+    {
+      "key": "c716dfb46f2147",
+      "source": "NASA Photojournal",
+      "category": "Science & Tech",
+      "emoji": "🌌",
+      "title": "NASA’s Europa Clipper Captures Earth in Infrared During Flyby",
+      "summary": "Description NASA’s Europa Clipper captured this infrared image of Earth with its Europa Thermal Imaging System (E-THEMIS) on Dec. 3, 2026, when the spacecraft used our home planet’s gravity to alter its…",
+      "url": "https://science.nasa.gov/photojournal/nasas-europa-clipper-captures-earth-in-infrared-during-flyby/",
+      "published": "2026-12-09T00:00:00+00:00",
+      "image": "",
+      "audio_url": "",
+      "transcript_url": ""
+    },
     {
       "key": "0d2b142a14b395",
       "source": "TED Talks Daily",
@@ -93,32 +184,6 @@
       "transcript_url": ""
     },
     {
-      "key": "3eda60b6e398cc",
-      "source": "NASA Photojournal",
-      "category": "Science & Tech",
-      "emoji": "🌌",
-      "title": "NASA’s Perseverance Views Boulder-Strewn ‘Idubi’ Region",
-      "summary": "Description NASA’s Perseverance Mars rover captured this mosaic looking toward a rocky area nicknamed “Idubi.” The composite was generated using 88 images taken by the rover’s Mastcam-Z instrument on Feb.…",
-      "url": "https://science.nasa.gov/photojournal/nasas-perseverance-views-boulder-strewn-idubi-region/",
-      "published": "2026-12-08T00:00:00+00:00",
-      "image": "",
-      "audio_url": "",
-      "transcript_url": ""
-    },
-    {
-      "key": "0f81da6a4d2199",
-      "source": "NASA Photojournal",
-      "category": "Science & Tech",
-      "emoji": "🌌",
-      "title": "Perseverance Captures Close-Up of ‘Mafotini’ Impact Breccia",
-      "summary": "Description NASA’s Perseverance Mars rover captured this close-up view of a rock target nicknamed “Mafotini” on Oct. 4, 2026, the 1,999th Martian day, or sol, of the mission. The image was taken by the…",
-      "url": "https://science.nasa.gov/photojournal/perseverance-captures-close-up-of-mafotini-impact-breccia/",
-      "published": "2026-12-08T00:00:00+00:00",
-      "image": "",
-      "audio_url": "",
-      "transcript_url": ""
-    },
-    {
       "key": "c174ebbd5278e4",
       "source": "Teen Vogue",
       "category": "Style & Trends",
@@ -171,19 +236,6 @@
       "transcript_url": ""
     },
     {
-      "key": "5e5d26506b3deb",
-      "source": "TED Talks Daily",
-      "category": "Podcast",
-      "emoji": "🎧",
-      "title": "Sunday Pick: Laverne Cox | from Design Matters",
-      "summary": "Laverne Cox—best known for her groundbreaking role as Sophia Burset on Orange Is the New Black—is an Emmy-winning actor, producer, advocate, and one of the defining cultural figures of our time. She joins…",
-      "url": "http://ted.com/podcasts",
-      "published": "2026-12-06T07:00:00+00:00",
-      "image": "",
-      "audio_url": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b12e2b6aaf674b16b9e61cf/media.mp3",
-      "transcript_url": ""
-    },
-    {
       "key": "f75a068e763377",
       "source": "TED Talks Daily",
       "category": "Podcast",
@@ -232,19 +284,6 @@
       "url": "https://www.teenvogue.com/story/is-spotify-wrapped-the-perfect-time-to-shoot-your-shot",
       "published": "2026-12-03T20:58:53+00:00",
       "image": "https://assets.teenvogue.com/photos/6b11d62fa68bab7152f89afd/master/pass/Spotify_26W_PR_MinutesListened.jpg",
-      "audio_url": "",
-      "transcript_url": ""
-    },
-    {
-      "key": "e1af827ffd9979",
-      "source": "Teen Vogue",
-      "category": "Style & Trends",
-      "emoji": "✨",
-      "title": "Zendaya Is the Latest Celeb to Try the Triangle of Death Piercing Trend",
-      "summary": "Face gems go a long way.",
-      "url": "https://www.teenvogue.com/story/zendaya-triangle-of-death-piercing-trend-dune-part-three-premiere-12-3-2026",
-      "published": "2026-12-03T16:56:53+00:00",
-      "image": "https://assets.teenvogue.com/photos/6b118924591a023cfaa4af6b/master/pass/2307970182",
       "audio_url": "",
       "transcript_url": ""
     },
@@ -314,45 +353,6 @@
       "transcript_url": ""
     },
     {
-      "key": "6df34bd39a941e",
-      "source": "Teen Vogue",
-      "category": "Style & Trends",
-      "emoji": "✨",
-      "title": "Inside the Milk Perfume Boom: Why Gen Z Is Obsessed With Lactonic Scents",
-      "summary": "Perfumers and dairy insiders explain why lactonic scents are taking over beauty.",
-      "url": "https://www.teenvogue.com/story/milk-perfume-trend-dairy-youth-proteinmaxxing-obsession",
-      "published": "2026-12-01T18:46:20+00:00",
-      "image": "https://assets.teenvogue.com/photos/69f115678aca6db1f57dcfd8/master/pass/MilkPerfumes_PROMO%20(1).jpg",
-      "audio_url": "",
-      "transcript_url": ""
-    },
-    {
-      "key": "2b1293863f9bda",
-      "source": "Smithsonian Arts & Culture",
-      "category": "Culture",
-      "emoji": "🎨",
-      "title": "The Best Books of 2026",
-      "summary": "Whether you're doing some holiday shopping or looking for your own next read, consider our thoughtfully curated lists",
-      "url": "https://www.smithsonianmag.com/arts-culture/the-best-books-of-2026-180989958/",
-      "published": "2026-12-01T14:41:21+00:00",
-      "image": "",
-      "audio_url": "",
-      "transcript_url": ""
-    },
-    {
-      "key": "f5b476c4ca3668",
-      "source": "BBC Learning English Conversations",
-      "category": "British English",
-      "emoji": "💬",
-      "title": "Give someone a break",
-      "summary": "This is an expression to say don't criticise yourself too much. Learn how to use it with Phil and Feifei. Get your free transcript of this episode so you can read along here:…",
-      "url": "http://www.bbc.co.uk/programmes/p0pqrm8y",
-      "published": "2026-12-01T09:30:00+00:00",
-      "image": "",
-      "audio_url": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pqrlyc.mp3",
-      "transcript_url": ""
-    },
-    {
       "key": "89d2c682777fe2",
       "source": "Smithsonian Science",
       "category": "Science & Tech",
@@ -415,6 +415,19 @@
       "published": "2026-11-24T17:35:08+00:00",
       "image": "",
       "audio_url": "",
+      "transcript_url": ""
+    },
+    {
+      "key": "9ae50d73e3d549",
+      "source": "BBC Learning English Conversations",
+      "category": "British English",
+      "emoji": "💬",
+      "title": "The English We Speak: In for a treat",
+      "summary": "This expression is about experiencing something enjoyable. Get your free transcript of this episode so you can read along here:…",
+      "url": "http://www.bbc.co.uk/programmes/p0pndtpr",
+      "published": "2026-11-17T12:21:00+00:00",
+      "image": "",
+      "audio_url": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pndt26.mp3",
       "transcript_url": ""
     },
     {
@@ -493,19 +506,6 @@
       "published": "2026-10-19T08:17:00+00:00",
       "image": "",
       "audio_url": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0phfw80.mp3",
-      "transcript_url": ""
-    },
-    {
-      "key": "b81b755dc0db73",
-      "source": "BBC Learning English Vocabulary",
-      "category": "British English",
-      "emoji": "🧠",
-      "title": "Adjectives ending with -ic and -ical",
-      "summary": "'Classic' or 'classical'? Learn about adjectives ending in -ic and -ical. Find Learning English Grammar: ✔️ https://www.bbc.co.uk/learningenglish/english/features/learning-english-grammar FIND BBC LEARNING…",
-      "url": "http://www.bbc.co.uk/programmes/p0pctlbw",
-      "published": "2026-09-28T08:14:00+00:00",
-      "image": "",
-      "audio_url": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pctl9z.mp3",
       "transcript_url": ""
     },
     {
