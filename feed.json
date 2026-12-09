@@ -1,6 +1,123 @@
 {
-  "updated_at": "2026-12-08T05:41:01.987803+00:00",
+  "updated_at": "2026-12-09T02:36:36.526055+00:00",
   "items": [
+    {
+      "key": "0d2b142a14b395",
+      "source": "TED Talks Daily",
+      "category": "Podcast",
+      "emoji": "🎧",
+      "title": "The 1-minute secret to forming a new habit | Christine Carter (re-release)",
+      "summary": "You know how resolutions often go: you set a goal and start strong ... then the motivation runs out and feelings of frustration and shame creep in. The struggle is real — but what if it doesn't have to be?…",
+      "url": "http://go.ted.com/christinecarter",
+      "published": "2026-12-08T16:00:00+00:00",
+      "image": "",
+      "audio_url": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b133dd0f39cbdd3228d5d22/media.mp3",
+      "transcript_url": ""
+    },
+    {
+      "key": "b7deb5795461c5",
+      "source": "Science News Explores",
+      "category": "Science & Tech",
+      "emoji": "🧪",
+      "title": "Meet the ‘fire amoeba,’ which thrives in record-breaking heat",
+      "summary": "Able to reproduce at 145 °F, the amoeba breaks the heat-tolerance record for eukaryotes — a domain of life that also includes plants, animals and fungi.",
+      "url": "https://www.snexplores.org/article/fire-amoeba-heat-record",
+      "published": "2026-12-08T11:30:00+00:00",
+      "image": "https://www.snexplores.org/wp-content/uploads/sites/3/2026/12/092126_JB_fireamoeba_main.jpg?w=798",
+      "audio_url": "",
+      "transcript_url": ""
+    },
+    {
+      "key": "172157c17fedf7",
+      "source": "Science News Explores",
+      "category": "Science & Tech",
+      "emoji": "🧪",
+      "title": "Let’s learn about fireworks chemistry",
+      "summary": "Why are some fireworks big booms of red sparks, while others are whistling ribbons of blue? Chemistry.",
+      "url": "https://www.snexplores.org/article/lets-learn-about-fireworks-chemistry",
+      "published": "2026-12-08T11:30:00+00:00",
+      "image": "https://www.snexplores.org/wp-content/uploads/sites/3/2026/12/1440_LLA_fireworks_feat.png?w=800",
+      "audio_url": "",
+      "transcript_url": ""
+    },
+    {
+      "key": "2f94a08cb580a6",
+      "source": "BBC Learning English Conversations",
+      "category": "British English",
+      "emoji": "💬",
+      "title": "Itching to",
+      "summary": "Have you wanted to do something for a while? If you're itching to do something, it means you really want to do it! Learn how to use this expression with Feifei and Neil. Get your free transcript of this…",
+      "url": "http://www.bbc.co.uk/programmes/p0ps37vt",
+      "published": "2026-12-08T11:05:00+00:00",
+      "image": "",
+      "audio_url": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0ps36qz.mp3",
+      "transcript_url": ""
+    },
+    {
+      "key": "d2067ad6bf2b54",
+      "source": "NASA Photojournal",
+      "category": "Science & Tech",
+      "emoji": "🌌",
+      "title": "Perseverance Captures a Record-Breaking Drive",
+      "summary": "Description NASA’s Perseverance Mars rover captured this movie showing the landscape where it set the record for greatest distance ever driven on another world. The rover reached a distance of 28.10 miles…",
+      "url": "https://science.nasa.gov/photojournal/perseverance-captures-a-record-breaking-drive/",
+      "published": "2026-12-08T00:00:00+00:00",
+      "image": "",
+      "audio_url": "",
+      "transcript_url": ""
+    },
+    {
+      "key": "bb83623f671504",
+      "source": "NASA Photojournal",
+      "category": "Science & Tech",
+      "emoji": "🌌",
+      "title": "Curiosity’s Close-Up of the ‘Nazca’ Drill Hole",
+      "summary": "Description NASA’s Curiosity Mars rover captured this close-up of the 49th successful hole it drilled on the Red Planet. The image of the hole and rock target, nicknamed “Nazca,” was captured Nov. 7, 2026,…",
+      "url": "https://science.nasa.gov/photojournal/curiositys-close-up-of-the-nazca-drill-hole/",
+      "published": "2026-12-08T00:00:00+00:00",
+      "image": "",
+      "audio_url": "",
+      "transcript_url": ""
+    },
+    {
+      "key": "abd76eaf1aea6d",
+      "source": "NASA Photojournal",
+      "category": "Science & Tech",
+      "emoji": "🌌",
+      "title": "NASA’s Perseverance Views Layered Slopes of ‘Singing Canyon’",
+      "summary": "Description NASA’s Perseverance Mars rover captured this mosaic looking toward the layered slopes of an area nicknamed “Singing Canyon.” Bands of light-toned rocky outcrops and boulders trace across the…",
+      "url": "https://science.nasa.gov/photojournal/nasas-perseverance-views-layered-slopes-of-singing-canyon/",
+      "published": "2026-12-08T00:00:00+00:00",
+      "image": "",
+      "audio_url": "",
+      "transcript_url": ""
+    },
+    {
+      "key": "3eda60b6e398cc",
+      "source": "NASA Photojournal",
+      "category": "Science & Tech",
+      "emoji": "🌌",
+      "title": "NASA’s Perseverance Views Boulder-Strewn ‘Idubi’ Region",
+      "summary": "Description NASA’s Perseverance Mars rover captured this mosaic looking toward a rocky area nicknamed “Idubi.” The composite was generated using 88 images taken by the rover’s Mastcam-Z instrument on Feb.…",
+      "url": "https://science.nasa.gov/photojournal/nasas-perseverance-views-boulder-strewn-idubi-region/",
+      "published": "2026-12-08T00:00:00+00:00",
+      "image": "",
+      "audio_url": "",
+      "transcript_url": ""
+    },
+    {
+      "key": "0f81da6a4d2199",
+      "source": "NASA Photojournal",
+      "category": "Science & Tech",
+      "emoji": "🌌",
+      "title": "Perseverance Captures Close-Up of ‘Mafotini’ Impact Breccia",
+      "summary": "Description NASA’s Perseverance Mars rover captured this close-up view of a rock target nicknamed “Mafotini” on Oct. 4, 2026, the 1,999th Martian day, or sol, of the mission. The image was taken by the…",
+      "url": "https://science.nasa.gov/photojournal/perseverance-captures-close-up-of-mafotini-impact-breccia/",
+      "published": "2026-12-08T00:00:00+00:00",
+      "image": "",
+      "audio_url": "",
+      "transcript_url": ""
+    },
     {
       "key": "c174ebbd5278e4",
       "source": "Teen Vogue",
@@ -37,19 +154,6 @@
       "url": "https://www.snexplores.org/article/ai-defeats-minecraft-ender-dragon",
       "published": "2026-12-07T11:30:00+00:00",
       "image": "https://www.snexplores.org/wp-content/uploads/sites/3/2026/12/1440_AI_beats_Minecraft_portal_feat.jpg?w=800",
-      "audio_url": "",
-      "transcript_url": ""
-    },
-    {
-      "key": "8dc31772be5d62",
-      "source": "Science News Explores",
-      "category": "Science & Tech",
-      "emoji": "🧪",
-      "title": "Scientists Say: Buoyancy",
-      "summary": "Push a beach ball underwater and release it to see this upward force in motion.",
-      "url": "https://www.snexplores.org/article/scientists-say-buoyancy-definition-pronunciation",
-      "published": "2026-12-07T11:30:00+00:00",
-      "image": "https://www.snexplores.org/wp-content/uploads/sites/3/2026/12/1440_SS_buoyancy_feat.png?w=800",
       "audio_url": "",
       "transcript_url": ""
     },
@@ -210,6 +314,19 @@
       "transcript_url": ""
     },
     {
+      "key": "6df34bd39a941e",
+      "source": "Teen Vogue",
+      "category": "Style & Trends",
+      "emoji": "✨",
+      "title": "Inside the Milk Perfume Boom: Why Gen Z Is Obsessed With Lactonic Scents",
+      "summary": "Perfumers and dairy insiders explain why lactonic scents are taking over beauty.",
+      "url": "https://www.teenvogue.com/story/milk-perfume-trend-dairy-youth-proteinmaxxing-obsession",
+      "published": "2026-12-01T18:46:20+00:00",
+      "image": "https://assets.teenvogue.com/photos/69f115678aca6db1f57dcfd8/master/pass/MilkPerfumes_PROMO%20(1).jpg",
+      "audio_url": "",
+      "transcript_url": ""
+    },
+    {
       "key": "2b1293863f9bda",
       "source": "Smithsonian Arts & Culture",
       "category": "Culture",
@@ -219,19 +336,6 @@
       "url": "https://www.smithsonianmag.com/arts-culture/the-best-books-of-2026-180989958/",
       "published": "2026-12-01T14:41:21+00:00",
       "image": "",
-      "audio_url": "",
-      "transcript_url": ""
-    },
-    {
-      "key": "e91e4f27e3e71d",
-      "source": "Science News Explores",
-      "category": "Science & Tech",
-      "emoji": "🧪",
-      "title": "Dazzling award-winning photos reveal tiny hidden worlds",
-      "summary": "Winners of this year’s Nikon Small World contest captured flying ink droplets, a molting tardigrade, an adorable jumping spider and more.",
-      "url": "https://www.snexplores.org/article/dazzling-science-photos-nikon-2026",
-      "published": "2026-12-01T11:30:00+00:00",
-      "image": "https://www.snexplores.org/wp-content/uploads/sites/3/2026/11/101926_NikonSmallWord_main.jpg?w=800",
       "audio_url": "",
       "transcript_url": ""
     },
@@ -258,19 +362,6 @@
       "url": "https://www.smithsonianmag.com/science-nature/the-ten-best-science-books-of-2026-180989935/",
       "published": "2026-11-30T17:00:00+00:00",
       "image": "",
-      "audio_url": "",
-      "transcript_url": ""
-    },
-    {
-      "key": "1377305c1b8a30",
-      "source": "Teen Vogue",
-      "category": "Style & Trends",
-      "emoji": "✨",
-      "title": "The Summer I Turned Pretty Movie: Release Date, Cast, and Everything We Know So Far",
-      "summary": "Mark your calendars!",
-      "url": "https://www.teenvogue.com/story/the-summer-i-turned-pretty-movie-everything-you-need-to-know",
-      "published": "2026-11-30T14:17:12+00:00",
-      "image": "https://assets.teenvogue.com/photos/68cc2c0d1db577577eea0787/master/pass/%C2%A9AnthonyGhnassia-454.jpg",
       "audio_url": "",
       "transcript_url": ""
     },
@@ -327,45 +418,6 @@
       "transcript_url": ""
     },
     {
-      "key": "62337e69d88bc4",
-      "source": "TED Talks Daily",
-      "category": "Podcast",
-      "emoji": "🎧",
-      "title": "Why intuition is the heart of music | Fabiola Reyna",
-      "summary": "For guitarist and TED Fellow Fabiola Reyna, music is first and foremost a way of connecting — to ourselves, our ancestors and each other. They take us inside their creative process, discussing why great…",
-      "url": "http://go.ted.com/FabiolaReyna",
-      "published": "2026-11-21T11:00:00+00:00",
-      "image": "",
-      "audio_url": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b00794904470b737a38a15a/media.mp3",
-      "transcript_url": ""
-    },
-    {
-      "key": "a20223533ccd7b",
-      "source": "NASA Photojournal",
-      "category": "Science & Tech",
-      "emoji": "🌌",
-      "title": "Curiosity Spots Drifting Twilight Clouds",
-      "summary": "Description NASA’s Curiosity Mars rover captured these drifting clouds on Oct. 31, 2026, the 5,061st Martian day, or sol, of the mission. The rover uses its navigation cameras to capture post-sunset clouds,…",
-      "url": "https://science.nasa.gov/photojournal/curiosity-spots-drifting-twilight-clouds/",
-      "published": "2026-11-20T00:00:00+00:00",
-      "image": "",
-      "audio_url": "",
-      "transcript_url": ""
-    },
-    {
-      "key": "9ae50d73e3d549",
-      "source": "BBC Learning English Conversations",
-      "category": "British English",
-      "emoji": "💬",
-      "title": "The English We Speak: In for a treat",
-      "summary": "This expression is about experiencing something enjoyable. Get your free transcript of this episode so you can read along here:…",
-      "url": "http://www.bbc.co.uk/programmes/p0pndtpr",
-      "published": "2026-11-17T12:21:00+00:00",
-      "image": "",
-      "audio_url": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pndt26.mp3",
-      "transcript_url": ""
-    },
-    {
       "key": "e950c6cfff9ddd",
       "source": "BBC Learning English Vocabulary",
       "category": "British English",
@@ -379,32 +431,6 @@
       "transcript_url": ""
     },
     {
-      "key": "cf15e8cbac60f9",
-      "source": "NASA Photojournal",
-      "category": "Science & Tech",
-      "emoji": "🌌",
-      "title": "A Collage Showing 49 Drill Holes Made by NASA’s Curiosity Mars Rover",
-      "summary": "Description This collage shows 49 drill holes captured by NASA’s Curiosity Mars rover as of November 2026. Each hole represents a sample collected from rocks on the Martian surface; Curiosity’s drill,…",
-      "url": "https://science.nasa.gov/photojournal/a-collage-showing-49-drill-holes-made-by-nasas-curiosity-mars-rover/",
-      "published": "2026-11-16T00:00:00+00:00",
-      "image": "",
-      "audio_url": "",
-      "transcript_url": ""
-    },
-    {
-      "key": "a1191657e50c6b",
-      "source": "NASA Photojournal",
-      "category": "Science & Tech",
-      "emoji": "🌌",
-      "title": "Sentinel-6B in Orbit Around Earth",
-      "summary": "Description This artist’s concept shows the Sentinel-6B satellite, which will become the reference satellite for other missions studying sea surface height.",
-      "url": "https://science.nasa.gov/photojournal/sentinel-6b-in-orbit-around-earth/",
-      "published": "2026-11-16T00:00:00+00:00",
-      "image": "",
-      "audio_url": "",
-      "transcript_url": ""
-    },
-    {
       "key": "19c4bd4893af97",
       "source": "BBC Learning English Conversations",
       "category": "British English",
@@ -415,19 +441,6 @@
       "published": "2026-11-10T11:14:00+00:00",
       "image": "",
       "audio_url": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pm8f16.mp3",
-      "transcript_url": ""
-    },
-    {
-      "key": "c0732f9a8b35e5",
-      "source": "Smithsonian Science",
-      "category": "Science & Tech",
-      "emoji": "🔭",
-      "title": "Fossil Footprints in Brazil Hint at a Cougar-Size Mammal That Walked Among Dinosaurs. It's Another Sign That Some Early Beasts Grew to Impressive Sizes After All",
-      "summary": "Don’t think of all Mesozoic mammals as meek and tiny—alongside the terrible lizards, some were giants in their own right",
-      "url": "https://www.smithsonianmag.com/science-nature/fossil-footprints-in-brazil-hint-at-a-cougar-size-mammal-that-walked-among-dinosaurs-its-another-sign-that-some-early-beasts-grew-to-impressive-sizes-after-all-180989815/",
-      "published": "2026-11-06T12:30:00+00:00",
-      "image": "",
-      "audio_url": "",
       "transcript_url": ""
     },
     {
@@ -465,19 +478,6 @@
       "summary": "Deborah Cook, costumer designer at stop-motion animation studio Laika, discusses creating tiny costumes for puppets in a fantastical world set in the forests of Portland, Oregon",
       "url": "https://www.smithsonianmag.com/arts-culture/wildwood-is-the-longest-stop-motion-animated-film-ever-each-frame-of-the-movie-is-a-marvel-of-handcrafted-world-building-180989742/",
       "published": "2026-10-23T16:45:28+00:00",
-      "image": "",
-      "audio_url": "",
-      "transcript_url": ""
-    },
-    {
-      "key": "e7b8c6c5e6698c",
-      "source": "Smithsonian Science",
-      "category": "Science & Tech",
-      "emoji": "🔭",
-      "title": "Green Sea Turtles Are Making a Remarkable Comeback on the Remote Aldabra Atoll and Around the World. But Their Recovery Is Far From Complete",
-      "summary": "One year after the species was reclassified from “endangered” to “least concern,” green turtles in the western Indian Ocean exemplify that return—and the subtleties a global designation can miss",
-      "url": "https://www.smithsonianmag.com/science-nature/green-sea-turtles-are-making-a-remarkable-comeback-on-the-remote-aldabra-atoll-and-around-the-world-but-their-recovery-is-far-from-complete-180989710/",
-      "published": "2026-10-21T19:00:00+00:00",
       "image": "",
       "audio_url": "",
       "transcript_url": ""
