@@ -1,6 +1,19 @@
 {
-  "updated_at": "2026-12-11T21:56:49.862515+00:00",
+  "updated_at": "2026-12-12T20:42:54.100781+00:00",
   "items": [
+    {
+      "key": "94d462dd55663f",
+      "source": "TED Talks Daily",
+      "category": "Podcast",
+      "emoji": "🎧",
+      "title": "Embryo screening is advancing fast. Where's the line? | Noor Siddiqui",
+      "summary": "What if parents could know more about their future baby's health before a pregnancy even began? Advances in reproductive technology are making it possible to screen embryos for thousands of genetic…",
+      "url": "http://go.ted.com/noorsiddiqui26",
+      "published": "2026-12-12T16:00:00+00:00",
+      "image": "",
+      "audio_url": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b1acc9d3dff61dae238dc78/media.mp3",
+      "transcript_url": ""
+    },
     {
       "key": "6d781d7096bda6",
       "source": "TED Talks Daily",
@@ -184,19 +197,6 @@
       "transcript_url": ""
     },
     {
-      "key": "7b3275fee5bb8b",
-      "source": "NASA Photojournal",
-      "category": "Science & Tech",
-      "emoji": "🌌",
-      "title": "NASA’s Europa Clipper Captures Crescent Earth",
-      "summary": "Description NASA’s Europa Clipper captured an image of crescent Earth during its flyby of our home planet on Dec. 3, 2026, using one of its two stellar reference units, also called a star tracker. The…",
-      "url": "https://science.nasa.gov/photojournal/nasas-europa-clipper-captures-crescent-earth/",
-      "published": "2026-12-09T00:00:00+00:00",
-      "image": "",
-      "audio_url": "",
-      "transcript_url": ""
-    },
-    {
       "key": "b7deb5795461c5",
       "source": "Science News Explores",
       "category": "Science & Tech",
@@ -243,6 +243,19 @@
       "title": "Curiosity’s Close-Up of the ‘Nazca’ Drill Hole",
       "summary": "Description NASA’s Curiosity Mars rover captured this close-up of the 49th successful hole it drilled on the Red Planet. The image of the hole and rock target, nicknamed “Nazca,” was captured Nov. 7, 2026,…",
       "url": "https://science.nasa.gov/photojournal/curiositys-close-up-of-the-nazca-drill-hole/",
+      "published": "2026-12-08T00:00:00+00:00",
+      "image": "",
+      "audio_url": "",
+      "transcript_url": ""
+    },
+    {
+      "key": "abd76eaf1aea6d",
+      "source": "NASA Photojournal",
+      "category": "Science & Tech",
+      "emoji": "🌌",
+      "title": "NASA’s Perseverance Views Layered Slopes of ‘Singing Canyon’",
+      "summary": "Description NASA’s Perseverance Mars rover captured this mosaic looking toward the layered slopes of an area nicknamed “Singing Canyon.” Bands of light-toned rocky outcrops and boulders trace across the…",
+      "url": "https://science.nasa.gov/photojournal/nasas-perseverance-views-layered-slopes-of-singing-canyon/",
       "published": "2026-12-08T00:00:00+00:00",
       "image": "",
       "audio_url": "",
@@ -301,32 +314,6 @@
       "transcript_url": ""
     },
     {
-      "key": "f75a068e763377",
-      "source": "TED Talks Daily",
-      "category": "Podcast",
-      "emoji": "🎧",
-      "title": "AI broke cybersecurity — can it fix it? | Mikko Hypponen",
-      "summary": "Cybersecurity researcher Mikko Hypponen saw AI’s hacking skills coming years before his peers believed him. In a year when rogue AI agents have broken out of their sandboxes and even hacked crypto…",
-      "url": "http://go.ted.com/mikkohypponen",
-      "published": "2026-12-05T16:00:00+00:00",
-      "image": "",
-      "audio_url": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b1190cc2f8918f6df4f7e94/media.mp3",
-      "transcript_url": ""
-    },
-    {
-      "key": "7a515a5bb8e101",
-      "source": "Teen Vogue",
-      "category": "Style & Trends",
-      "emoji": "✨",
-      "title": "Manon Hopped on the Sheer Trend with a Canadian Tuxedo Look",
-      "summary": "Another great look for the collection.",
-      "url": "https://www.teenvogue.com/story/manon-sheer-trend-canadian-tuxedo-12-4-2026",
-      "published": "2026-12-04T18:06:54+00:00",
-      "image": "https://assets.teenvogue.com/photos/6b12d0377f3fa56285277718/master/pass/2307547147",
-      "audio_url": "",
-      "transcript_url": ""
-    },
-    {
       "key": "35066af8eba49c",
       "source": "Smithsonian Arts & Culture",
       "category": "Culture",
@@ -336,6 +323,19 @@
       "url": "https://www.smithsonianmag.com/arts-culture/the-ten-best-photography-books-of-2026-180989904/",
       "published": "2026-12-04T13:00:00+00:00",
       "image": "",
+      "audio_url": "",
+      "transcript_url": ""
+    },
+    {
+      "key": "e73d34ef019a56",
+      "source": "Teen Vogue",
+      "category": "Style & Trends",
+      "emoji": "✨",
+      "title": "Is Spotify Wrapped the Perfect Time to Shoot Your Shot?",
+      "summary": "Whether you’re swiping up on stories or showing off your music taste, Spotify Wrapped is a key opportunity in modern day dating.",
+      "url": "https://www.teenvogue.com/story/is-spotify-wrapped-the-perfect-time-to-shoot-your-shot",
+      "published": "2026-12-03T20:58:53+00:00",
+      "image": "https://assets.teenvogue.com/photos/6b11d62fa68bab7152f89afd/master/pass/Spotify_26W_PR_MinutesListened.jpg",
       "audio_url": "",
       "transcript_url": ""
     },
