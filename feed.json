@@ -1,6 +1,58 @@
 {
-  "updated_at": "2026-12-13T19:55:12.276040+00:00",
+  "updated_at": "2026-12-14T22:35:04.585525+00:00",
   "items": [
+    {
+      "key": "5a183031e394c3",
+      "source": "TED Talks Daily",
+      "category": "Podcast",
+      "emoji": "🎧",
+      "title": "What we can learn from parents with disabilities | Marjorie Aunos",
+      "summary": "Many parents turn to best-selling books and popular blogs for advice on raising kids, but every expert seems to say something different. Disability researcher Marjorie Aunos believes that’s because they’re…",
+      "url": "http://go.ted.com/marjorieaunos",
+      "published": "2026-12-14T16:00:00+00:00",
+      "image": "",
+      "audio_url": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b1c2318cfc38d60f4abd0ee/media.mp3",
+      "transcript_url": ""
+    },
+    {
+      "key": "931b97c901b581",
+      "source": "Teen Vogue",
+      "category": "Style & Trends",
+      "emoji": "✨",
+      "title": "16 Best K-pop Music Videos of 2026: Evan, ATEEZ, A20 LITE, and More",
+      "summary": "Long live the music video!",
+      "url": "https://www.teenvogue.com/story/best-k-pop-music-videos-of-2026",
+      "published": "2026-12-14T15:15:28+00:00",
+      "image": "https://assets.teenvogue.com/photos/6a983e3c24e50093ac818f6b/master/pass/TnV-Sept_Evan_-10.jpg",
+      "audio_url": "",
+      "transcript_url": ""
+    },
+    {
+      "key": "1faa68a7c2dbfa",
+      "source": "Science News Explores",
+      "category": "Science & Tech",
+      "emoji": "🧪",
+      "title": "Scientists Say: Habitat",
+      "summary": "Think of an aquarium tank or a pet tarantula's terrarium as a humanmade habitat.",
+      "url": "https://www.snexplores.org/article/scientists-say-habitat-definition-pronunciation",
+      "published": "2026-12-14T11:30:00+00:00",
+      "image": "https://www.snexplores.org/wp-content/uploads/sites/3/2026/12/1440_SS_habitat_feat.png?w=800",
+      "audio_url": "",
+      "transcript_url": ""
+    },
+    {
+      "key": "8f218efc8ecb8a",
+      "source": "BBC Learning English Vocabulary",
+      "category": "British English",
+      "emoji": "🧠",
+      "title": "Words with double letters",
+      "summary": "Catherine and Neil talk about spelling words with double letters, such as 'accommodation' Try some of our other podcasts, including: ✔️ Real Easy English ✔️ The English We Speak ✔️ Learning English from the…",
+      "url": "http://www.bbc.co.uk/programmes/p0pt4rgy",
+      "published": "2026-12-14T10:46:00+00:00",
+      "image": "",
+      "audio_url": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pt4r3g.mp3",
+      "transcript_url": ""
+    },
     {
       "key": "94d462dd55663f",
       "source": "TED Talks Daily",
@@ -15,19 +67,6 @@
       "transcript_url": ""
     },
     {
-      "key": "6d781d7096bda6",
-      "source": "TED Talks Daily",
-      "category": "Podcast",
-      "emoji": "🎧",
-      "title": "Want someone to change? Ask this question | Philip Jameson",
-      "summary": "Why is it so hard to get someone to change? Leadership expert Philip Jameson has spent years watching people pitch smart ideas at work, only to be met with colleagues resistant to adjusting how things get…",
-      "url": "http://go.ted.com/philipjameson",
-      "published": "2026-12-11T16:00:00+00:00",
-      "image": "",
-      "audio_url": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b19add2948562f8b2937323/media.mp3",
-      "transcript_url": ""
-    },
-    {
       "key": "e4e0a63215b9ed",
       "source": "Teen Vogue",
       "category": "Style & Trends",
@@ -37,19 +76,6 @@
       "url": "https://www.teenvogue.com/story/jyt-jingle-ball-tour-gapstudio-zac-posen-custom-looks-interview",
       "published": "2026-12-11T14:00:00+00:00",
       "image": "https://assets.teenvogue.com/photos/6b16f2005f9c3db1a06ae0c4/master/pass/2307697225",
-      "audio_url": "",
-      "transcript_url": ""
-    },
-    {
-      "key": "d813287bd5a982",
-      "source": "Science News Explores",
-      "category": "Science & Tech",
-      "emoji": "🧪",
-      "title": "A choir of ancient insects filled Jurassic rainforests with song",
-      "summary": "Sound-making structures on preserved wings reveal the ancient insects’ mating calls. This allowed scientists to re-create part of a Jurassic soundscape.",
-      "url": "https://www.snexplores.org/article/ancient-jurassic-sound-insect-songs",
-      "published": "2026-12-11T11:30:00+00:00",
-      "image": "https://www.snexplores.org/wp-content/uploads/sites/3/2026/12/090326_CW_Jurassic_main.jpg?w=800",
       "audio_url": "",
       "transcript_url": ""
     },
@@ -327,19 +353,6 @@
       "transcript_url": ""
     },
     {
-      "key": "e73d34ef019a56",
-      "source": "Teen Vogue",
-      "category": "Style & Trends",
-      "emoji": "✨",
-      "title": "Is Spotify Wrapped the Perfect Time to Shoot Your Shot?",
-      "summary": "Whether you’re swiping up on stories or showing off your music taste, Spotify Wrapped is a key opportunity in modern day dating.",
-      "url": "https://www.teenvogue.com/story/is-spotify-wrapped-the-perfect-time-to-shoot-your-shot",
-      "published": "2026-12-03T20:58:53+00:00",
-      "image": "https://assets.teenvogue.com/photos/6b11d62fa68bab7152f89afd/master/pass/Spotify_26W_PR_MinutesListened.jpg",
-      "audio_url": "",
-      "transcript_url": ""
-    },
-    {
       "key": "399a1fb2c5fde0",
       "source": "Science News Explores",
       "category": "Science & Tech",
@@ -389,19 +402,6 @@
       "published": "2026-11-26T09:31:00+00:00",
       "image": "",
       "audio_url": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0ppzxv4.mp3",
-      "transcript_url": ""
-    },
-    {
-      "key": "cab5e09a4092a0",
-      "source": "BBC Learning English Vocabulary",
-      "category": "British English",
-      "emoji": "🧠",
-      "title": "Business jargon",
-      "summary": "Can you think out of the box or take the helicopter view at work? Learn business jargon. Visit our website ✔️ https://www.bbc.co.uk/learningenglish Follow us ✔️…",
-      "url": "http://www.bbc.co.uk/programmes/p0ppf6kj",
-      "published": "2026-11-23T09:08:00+00:00",
-      "image": "",
-      "audio_url": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0ppf4l3.mp3",
       "transcript_url": ""
     },
     {
