@@ -1,6 +1,19 @@
 {
-  "updated_at": "2026-12-17T11:39:41.701844+00:00",
+  "updated_at": "2026-12-17T21:11:38.242818+00:00",
   "items": [
+    {
+      "key": "9eb8f316964083",
+      "source": "Science News Explores",
+      "category": "Science & Tech",
+      "emoji": "🧪",
+      "title": "A planet beyond our solar system may glow like Earth’s northern lights",
+      "summary": "Radio waves from the distant gas giant may hint at its auroral glow — and the superstrong magnetic field behind it.",
+      "url": "https://www.snexplores.org/article/radio-waves-exoplanet-aurora-glow",
+      "published": "2026-12-17T14:58:43+00:00",
+      "image": "https://www.snexplores.org/wp-content/uploads/sites/3/2026/12/1226_radiowaves-news_main.jpeg?w=800",
+      "audio_url": "",
+      "transcript_url": ""
+    },
     {
       "key": "7b42306e3e14e5",
       "source": "Science News Explores",
@@ -132,19 +145,6 @@
       "transcript_url": ""
     },
     {
-      "key": "473a736c7b94f8",
-      "source": "Science News Explores",
-      "category": "Science & Tech",
-      "emoji": "🧪",
-      "title": "A newfound compound may fight a deadly brain-eating amoeba",
-      "summary": "A molecule from deep-sea bacteria slowed the amoeba’s growth in lab tests, raising hope for a new treatment.",
-      "url": "https://www.snexplores.org/article/compound-fight-brain-eating-amoeba",
-      "published": "2026-12-15T11:30:00+00:00",
-      "image": "https://www.snexplores.org/wp-content/uploads/sites/3/2026/12/111926_AS_brain-eating-amoeba_main.jpg?w=800",
-      "audio_url": "",
-      "transcript_url": ""
-    },
-    {
       "key": "f9fc89a3befc78",
       "source": "BBC Learning English Conversations",
       "category": "British English",
@@ -171,19 +171,6 @@
       "transcript_url": ""
     },
     {
-      "key": "931b97c901b581",
-      "source": "Teen Vogue",
-      "category": "Style & Trends",
-      "emoji": "✨",
-      "title": "16 Best K-pop Music Videos of 2026: Evan, ATEEZ, A20 LITE, and More",
-      "summary": "Long live the music video!",
-      "url": "https://www.teenvogue.com/story/best-k-pop-music-videos-of-2026",
-      "published": "2026-12-14T15:15:28+00:00",
-      "image": "https://assets.teenvogue.com/photos/6a983e3c24e50093ac818f6b/master/pass/TnV-Sept_Evan_-10.jpg",
-      "audio_url": "",
-      "transcript_url": ""
-    },
-    {
       "key": "8f218efc8ecb8a",
       "source": "BBC Learning English Vocabulary",
       "category": "British English",
@@ -194,6 +181,19 @@
       "published": "2026-12-14T10:46:00+00:00",
       "image": "",
       "audio_url": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pt4r3g.mp3",
+      "transcript_url": ""
+    },
+    {
+      "key": "e4e0a63215b9ed",
+      "source": "Teen Vogue",
+      "category": "Style & Trends",
+      "emoji": "✨",
+      "title": "JYT Talk Personal Style, Jingle Ball Tour, Holiday Plans, and New Year's Resolutions",
+      "summary": "Midway through the Jingle Ball Tour, the quintet sits down with Teen Vogue for a candid chat.",
+      "url": "https://www.teenvogue.com/story/jyt-jingle-ball-tour-gapstudio-zac-posen-custom-looks-interview",
+      "published": "2026-12-11T14:00:00+00:00",
+      "image": "https://assets.teenvogue.com/photos/6b16f2005f9c3db1a06ae0c4/master/pass/2307697225",
+      "audio_url": "",
       "transcript_url": ""
     },
     {
@@ -288,19 +288,6 @@
       "transcript_url": ""
     },
     {
-      "key": "01692b678ccbfb",
-      "source": "BBC Learning English Vocabulary",
-      "category": "British English",
-      "emoji": "🧠",
-      "title": "English in a Minute: Four meanings of 'post'",
-      "summary": "You might already know what 'post' means – it's the letters and parcels that you receive in the mail. But do you know these four other meanings? Get to know the word 'post' with Georgie! TRANSCRIPT Find a…",
-      "url": "http://www.bbc.co.uk/programmes/p0ppltxw",
-      "published": "2026-12-09T14:00:00+00:00",
-      "image": "",
-      "audio_url": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0ppls22.mp3",
-      "transcript_url": ""
-    },
-    {
       "key": "956d36e59a7ada",
       "source": "NASA Photojournal",
       "category": "Science & Tech",
@@ -366,6 +353,19 @@
       "transcript_url": ""
     },
     {
+      "key": "8cbe32fbcc12f1",
+      "source": "Smithsonian Arts & Culture",
+      "category": "Culture",
+      "emoji": "🎨",
+      "title": "Why Mike Love’s Greatest Legacy May Be His Advocacy for Meditation as a Way to Live a Better Life",
+      "summary": "At the peak of his musical prowess and fame, the enigmatic Beach Boy turned to the practice as a guide to inner peace. He would become one of its most famous champions",
+      "url": "https://www.smithsonianmag.com/arts-culture/why-mike-loves-greatest-legacy-may-be-his-advocacy-for-meditation-as-a-way-to-live-a-better-life-180989966/",
+      "published": "2026-12-01T19:19:35+00:00",
+      "image": "",
+      "audio_url": "",
+      "transcript_url": ""
+    },
+    {
       "key": "89d2c682777fe2",
       "source": "Smithsonian Science",
       "category": "Science & Tech",
@@ -418,16 +418,16 @@
       "transcript_url": ""
     },
     {
-      "key": "3e84b6d925fba6",
-      "source": "Smithsonian Arts & Culture",
-      "category": "Culture",
-      "emoji": "🎨",
-      "title": "The Intricate Textile Designs of William Morris Bring Into Conflict the Concepts of Art and Accessibility",
-      "summary": "The 19th-century craftsman extolled the universal right to beauty. The problem was that his handmade items were necessarily expensive",
-      "url": "https://www.smithsonianmag.com/arts-culture/intricate-textile-designs-william-morris-bring-conflict-concepts-art-accessibility-180989837/",
-      "published": "2026-11-16T15:00:00+00:00",
+      "key": "e950c6cfff9ddd",
+      "source": "BBC Learning English Vocabulary",
+      "category": "British English",
+      "emoji": "🧠",
+      "title": "Pronouncing words that start with ‘c’",
+      "summary": "Listen out for words that begin with the /s/ sound but start with the letter 'c'. Visit our website ✔️ https://www.bbc.co.uk/learningenglish Follow us ✔️ https://www.bbc.co.uk/learningenglish/followus WATCH…",
+      "url": "http://www.bbc.co.uk/programmes/p0pn744v",
+      "published": "2026-11-16T09:31:00+00:00",
       "image": "",
-      "audio_url": "",
+      "audio_url": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pn7426.mp3",
       "transcript_url": ""
     },
     {
