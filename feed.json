@@ -1,6 +1,32 @@
 {
-  "updated_at": "2026-12-16T23:26:07.628380+00:00",
+  "updated_at": "2026-12-17T11:39:41.701844+00:00",
   "items": [
+    {
+      "key": "7b42306e3e14e5",
+      "source": "Science News Explores",
+      "category": "Science & Tech",
+      "emoji": "🧪",
+      "title": "Experiment: Which materials block a Wi-Fi signal?",
+      "summary": "Spotty Wi-Fi can be a big pain. Try testing different materials to see if they block internet connectivity.",
+      "url": "https://www.snexplores.org/article/materials-block-wi-fi-signal",
+      "published": "2026-12-17T11:30:00+00:00",
+      "image": "https://www.snexplores.org/wp-content/uploads/sites/3/2026/12/1440_wifi_experiment_feat.jpg?w=800",
+      "audio_url": "",
+      "transcript_url": ""
+    },
+    {
+      "key": "55da13e3269ac8",
+      "source": "BBC 6 Minute English",
+      "category": "British English",
+      "emoji": "🇬🇧",
+      "title": "How to enjoy winter",
+      "summary": "What is your favourite season? Do you prefer it when it's hot, cold, dry or wet? Or perhaps you don't have a winter season where you live! Many people in the UK find the winter months hard, as they don't…",
+      "url": "http://www.bbc.co.uk/programmes/p0ptq39n",
+      "published": "2026-12-17T09:01:00+00:00",
+      "image": "",
+      "audio_url": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0ptq316.mp3",
+      "transcript_url": ""
+    },
     {
       "key": "fc573c08ea3729",
       "source": "TED Talks Daily",
@@ -154,19 +180,6 @@
       "url": "https://www.teenvogue.com/story/best-k-pop-music-videos-of-2026",
       "published": "2026-12-14T15:15:28+00:00",
       "image": "https://assets.teenvogue.com/photos/6a983e3c24e50093ac818f6b/master/pass/TnV-Sept_Evan_-10.jpg",
-      "audio_url": "",
-      "transcript_url": ""
-    },
-    {
-      "key": "1faa68a7c2dbfa",
-      "source": "Science News Explores",
-      "category": "Science & Tech",
-      "emoji": "🧪",
-      "title": "Scientists Say: Habitat",
-      "summary": "Think of an aquarium tank or a pet tarantula's terrarium as a humanmade habitat.",
-      "url": "https://www.snexplores.org/article/scientists-say-habitat-definition-pronunciation",
-      "published": "2026-12-14T11:30:00+00:00",
-      "image": "https://www.snexplores.org/wp-content/uploads/sites/3/2026/12/1440_SS_habitat_feat.png?w=800",
       "audio_url": "",
       "transcript_url": ""
     },
@@ -405,19 +418,6 @@
       "transcript_url": ""
     },
     {
-      "key": "9ae50d73e3d549",
-      "source": "BBC Learning English Conversations",
-      "category": "British English",
-      "emoji": "💬",
-      "title": "The English We Speak: In for a treat",
-      "summary": "This expression is about experiencing something enjoyable. Get your free transcript of this episode so you can read along here:…",
-      "url": "http://www.bbc.co.uk/programmes/p0pndtpr",
-      "published": "2026-11-17T12:21:00+00:00",
-      "image": "",
-      "audio_url": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pndt26.mp3",
-      "transcript_url": ""
-    },
-    {
       "key": "3e84b6d925fba6",
       "source": "Smithsonian Arts & Culture",
       "category": "Culture",
@@ -428,19 +428,6 @@
       "published": "2026-11-16T15:00:00+00:00",
       "image": "",
       "audio_url": "",
-      "transcript_url": ""
-    },
-    {
-      "key": "e950c6cfff9ddd",
-      "source": "BBC Learning English Vocabulary",
-      "category": "British English",
-      "emoji": "🧠",
-      "title": "Pronouncing words that start with ‘c’",
-      "summary": "Listen out for words that begin with the /s/ sound but start with the letter 'c'. Visit our website ✔️ https://www.bbc.co.uk/learningenglish Follow us ✔️ https://www.bbc.co.uk/learningenglish/followus WATCH…",
-      "url": "http://www.bbc.co.uk/programmes/p0pn744v",
-      "published": "2026-11-16T09:31:00+00:00",
-      "image": "",
-      "audio_url": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pn7426.mp3",
       "transcript_url": ""
     },
     {
@@ -480,6 +467,19 @@
       "published": "2026-10-28T11:00:00+00:00",
       "image": "",
       "audio_url": "",
+      "transcript_url": ""
+    },
+    {
+      "key": "ca1a4de561f927",
+      "source": "BBC Learning English Vocabulary",
+      "category": "British English",
+      "emoji": "🧠",
+      "title": "Prefixes: re- pre- and pro-",
+      "summary": "Do you recycle your rubbish? We talk about words with the prefixes re, pre and pro. For more great language tips and programmes visit bbclearningenglish.com Find programmes to practise your reading,…",
+      "url": "http://www.bbc.co.uk/programmes/p0pjn13w",
+      "published": "2026-10-26T09:56:00+00:00",
+      "image": "",
+      "audio_url": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pjn0b3.mp3",
       "transcript_url": ""
     },
     {
