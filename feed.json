@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T21:11:38.242818+00:00",
+  "updated_at": "2026-12-18T11:16:57.727983+00:00",
   "items": [
     {
       "key": "9eb8f316964083",
@@ -236,19 +236,6 @@
       "transcript_url": ""
     },
     {
-      "key": "41e434a2daacd6",
-      "source": "BBC 6 Minute English",
-      "category": "British English",
-      "emoji": "🇬🇧",
-      "title": "The future of Vietnam’s coffee",
-      "summary": "How many coffees have you had today? We do of course love a cup of tea in the UK, but many of us also like to drink coffee... in fact, some of us actually prefer it! But do you know where the coffee you…",
-      "url": "http://www.bbc.co.uk/programmes/p0psgn8p",
-      "published": "2026-12-10T10:20:00+00:00",
-      "image": "",
-      "audio_url": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0psghlz.mp3",
-      "transcript_url": ""
-    },
-    {
       "key": "8aa4a8d644403a",
       "source": "Smithsonian Arts & Culture",
       "category": "Culture",
@@ -415,6 +402,19 @@
       "published": "2026-11-23T09:08:00+00:00",
       "image": "",
       "audio_url": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0ppf4l3.mp3",
+      "transcript_url": ""
+    },
+    {
+      "key": "9ae50d73e3d549",
+      "source": "BBC Learning English Conversations",
+      "category": "British English",
+      "emoji": "💬",
+      "title": "The English We Speak: In for a treat",
+      "summary": "This expression is about experiencing something enjoyable. Get your free transcript of this episode so you can read along here:…",
+      "url": "http://www.bbc.co.uk/programmes/p0pndtpr",
+      "published": "2026-11-17T12:21:00+00:00",
+      "image": "",
+      "audio_url": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pndt26.mp3",
       "transcript_url": ""
     },
     {
