@@ -1,6 +1,84 @@
 {
-  "updated_at": "2026-12-18T11:16:57.727983+00:00",
+  "updated_at": "2026-12-18T21:08:26.716931+00:00",
   "items": [
+    {
+      "key": "82c019884e6434",
+      "source": "Smithsonian Science",
+      "category": "Science & Tech",
+      "emoji": "🔭",
+      "title": "The Massive Sandworms From 'Dune' Aren't Real. But Here's How Some of Earth's Actual Animals Became Giants",
+      "summary": "The terrifying fictional worms are about 14 times longer than the biggest blue whales, the heftiest creatures ever to roam our planet. If the invertebrates were real, they’d probably collapse in on themselves",
+      "url": "https://www.smithsonianmag.com/science-nature/the-massive-sandworms-from-dune-arent-real-but-heres-how-some-of-earths-actual-animals-became-giants-180990072/",
+      "published": "2026-12-18T15:00:00+00:00",
+      "image": "",
+      "audio_url": "",
+      "transcript_url": ""
+    },
+    {
+      "key": "e54c0b9966269d",
+      "source": "Teen Vogue",
+      "category": "Style & Trends",
+      "emoji": "✨",
+      "title": "15 Sneaker Trends for 2027: Retro, Ballet, Animal Print, Metallic, and More",
+      "summary": "You might already have some of these styles.",
+      "url": "https://www.teenvogue.com/story/sneaker-trends",
+      "published": "2026-12-18T14:42:48+00:00",
+      "image": "https://assets.teenvogue.com/photos/6ae37926f1f3c33d3c39f20e/master/pass/Tongue.jpg",
+      "audio_url": "",
+      "transcript_url": ""
+    },
+    {
+      "key": "666727efba4003",
+      "source": "Smithsonian Science",
+      "category": "Science & Tech",
+      "emoji": "🔭",
+      "title": "Join in All the Reindeer Games With These 15 Glorious Photographs of the Antlered Mammals, Just in Time for Christmas",
+      "summary": "You won’t see Cupid, Prancer, Vixen or Rudolph, but you’ll find many more of the ungulates as they wander their Arctic homelands",
+      "url": "https://www.smithsonianmag.com/science-nature/join-in-all-the-reindeer-games-with-these-15-glorious-photographs-of-the-antlered-mammals-just-in-time-for-christmas-180990080/",
+      "published": "2026-12-18T13:00:00+00:00",
+      "image": "",
+      "audio_url": "",
+      "transcript_url": ""
+    },
+    {
+      "key": "e9bbe1a0a9edae",
+      "source": "Smithsonian Arts & Culture",
+      "category": "Culture",
+      "emoji": "🎨",
+      "title": "The Ten Best Children's Books of 2026",
+      "summary": "This year’s top titles include a playful peek-through picture book, a wordless work of art and an arduously illustrated fever dream",
+      "url": "https://www.smithsonianmag.com/arts-culture/the-ten-best-childrens-books-of-2026-180990068/",
+      "published": "2026-12-18T12:30:00+00:00",
+      "image": "",
+      "audio_url": "",
+      "transcript_url": ""
+    },
+    {
+      "key": "6ea0e8969ed828",
+      "source": "Science News Explores",
+      "category": "Science & Tech",
+      "emoji": "🧪",
+      "title": "Math’s biggest mystery appears solved — with some help from AI",
+      "summary": "The proof apparently settles math's 167-year-old Riemann hypothesis, which is related to prime numbers.",
+      "url": "https://www.snexplores.org/article/ai-solved-riemann-proof-math-mystery",
+      "published": "2026-12-18T11:30:00+00:00",
+      "image": "https://www.snexplores.org/wp-content/uploads/sites/3/2026/12/1440_Reimann_proof_AI_feat.jpg?w=800",
+      "audio_url": "",
+      "transcript_url": ""
+    },
+    {
+      "key": "84c120e23b4e0d",
+      "source": "TED Talks Daily",
+      "category": "Podcast",
+      "emoji": "🎧",
+      "title": "Why your best investment choice is to go clean | Emmanuel Lagarrigue",
+      "summary": "Climate investor Emmanuel Lagarrigue says there’s one idea he can’t accept: that solving climate change has to come at a cost. As the leader of a multibillion-dollar global fund that invests in climate…",
+      "url": "http://go.ted.com/emmanuellagarrigue",
+      "published": "2026-12-18T05:00:00+00:00",
+      "image": "",
+      "audio_url": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b218d83e217532856ae66af/media.mp3",
+      "transcript_url": ""
+    },
     {
       "key": "9eb8f316964083",
       "source": "Science News Explores",
@@ -119,19 +197,6 @@
       "transcript_url": ""
     },
     {
-      "key": "8d666df9857f23",
-      "source": "Teen Vogue",
-      "category": "Style & Trends",
-      "emoji": "✨",
-      "title": "Meet Haute and Freddy, the Gaga-Approved Rising Pop Duo Making a ‘Ren Faire Extravaganza’ on Tour",
-      "summary": "Disillusioned with the music industry, pop duo Haute & Freddy created their own circus.",
-      "url": "https://www.teenvogue.com/story/meet-haute-freddy-gaga-approved-rising-pop-duo-interview",
-      "published": "2026-12-15T12:00:00+00:00",
-      "image": "https://assets.teenvogue.com/photos/6b1c45877b7927150478a2a2/master/pass/2026_EH_HF_245%20(1).jpg",
-      "audio_url": "",
-      "transcript_url": ""
-    },
-    {
       "key": "0670ae0ba96b9f",
       "source": "Science News Explores",
       "category": "Science & Tech",
@@ -210,32 +275,6 @@
       "transcript_url": ""
     },
     {
-      "key": "8b9278b9babd7d",
-      "source": "Smithsonian Science",
-      "category": "Science & Tech",
-      "emoji": "🔭",
-      "title": "Earth's Biggest Migration Happens in the Ocean's Twilight Zone. But These Vertical Movements of Plankton, Shrimp and Fish Are in Peril, With the Whole Ecosystem at Stake",
-      "summary": "Every night, countless creatures travel from the deep ocean to the surface to feed. Warming waters and oxygen loss are changing where they can survive, and scientists are racing to understand their movements",
-      "url": "https://www.smithsonianmag.com/science-nature/earths-biggest-migration-happens-in-the-oceans-twilight-zone-but-these-vertical-movements-of-plankton-shrimp-and-fish-are-in-peril-with-the-whole-ecosystem-at-stake-180989983/",
-      "published": "2026-12-10T16:00:00+00:00",
-      "image": "",
-      "audio_url": "",
-      "transcript_url": ""
-    },
-    {
-      "key": "62d3b07e3a0b80",
-      "source": "Science News Explores",
-      "category": "Science & Tech",
-      "emoji": "🧪",
-      "title": "How one writer explored what brain rot does to us",
-      "summary": "Kathryn Hulick’s award-winning writing on tech and AI aims to help people build a healthy relationship with their devices.",
-      "url": "https://www.snexplores.org/article/writer-explored-what-brain-rot-does",
-      "published": "2026-12-10T11:30:00+00:00",
-      "image": "https://www.snexplores.org/wp-content/uploads/sites/3/2026/12/1440_KathrynHulick-brainrot_QA_feat_rev2.jpg?w=800",
-      "audio_url": "",
-      "transcript_url": ""
-    },
-    {
       "key": "8aa4a8d644403a",
       "source": "Smithsonian Arts & Culture",
       "category": "Culture",
@@ -246,19 +285,6 @@
       "published": "2026-12-09T18:22:12+00:00",
       "image": "",
       "audio_url": "",
-      "transcript_url": ""
-    },
-    {
-      "key": "eec8c93227c03d",
-      "source": "TED Talks Daily",
-      "category": "Podcast",
-      "emoji": "🎧",
-      "title": "How AI agents could change online shopping | Tom Gruber",
-      "summary": "The world of e-commerce is full of algorithms and advertisements designed to trick you into buying things you probably don’t need. What if there’s another way? Computer scientist Tom Gruber reimagines the…",
-      "url": "http://go.ted.com/tomgruber26",
-      "published": "2026-12-09T16:00:00+00:00",
-      "image": "",
-      "audio_url": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b16e7bd427ef08c9a51d6f4/media.mp3",
       "transcript_url": ""
     },
     {
@@ -340,19 +366,6 @@
       "transcript_url": ""
     },
     {
-      "key": "8cbe32fbcc12f1",
-      "source": "Smithsonian Arts & Culture",
-      "category": "Culture",
-      "emoji": "🎨",
-      "title": "Why Mike Love’s Greatest Legacy May Be His Advocacy for Meditation as a Way to Live a Better Life",
-      "summary": "At the peak of his musical prowess and fame, the enigmatic Beach Boy turned to the practice as a guide to inner peace. He would become one of its most famous champions",
-      "url": "https://www.smithsonianmag.com/arts-culture/why-mike-loves-greatest-legacy-may-be-his-advocacy-for-meditation-as-a-way-to-live-a-better-life-180989966/",
-      "published": "2026-12-01T19:19:35+00:00",
-      "image": "",
-      "audio_url": "",
-      "transcript_url": ""
-    },
-    {
       "key": "89d2c682777fe2",
       "source": "Smithsonian Science",
       "category": "Science & Tech",
@@ -405,19 +418,6 @@
       "transcript_url": ""
     },
     {
-      "key": "9ae50d73e3d549",
-      "source": "BBC Learning English Conversations",
-      "category": "British English",
-      "emoji": "💬",
-      "title": "The English We Speak: In for a treat",
-      "summary": "This expression is about experiencing something enjoyable. Get your free transcript of this episode so you can read along here:…",
-      "url": "http://www.bbc.co.uk/programmes/p0pndtpr",
-      "published": "2026-11-17T12:21:00+00:00",
-      "image": "",
-      "audio_url": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pndt26.mp3",
-      "transcript_url": ""
-    },
-    {
       "key": "e950c6cfff9ddd",
       "source": "BBC Learning English Vocabulary",
       "category": "British English",
@@ -444,16 +444,16 @@
       "transcript_url": ""
     },
     {
-      "key": "4ce87108d5f13a",
-      "source": "Smithsonian Innovation",
-      "category": "Science & Tech",
-      "emoji": "💡",
-      "title": "Before Mountain Biking Became One of the Most Popular Recreational Sports, Adventurous Souls of the American West Had to Invent a Rugged Bike",
-      "summary": "The origin story has two settings: In Colorado, a gang of riders had the tenacity to conquer a treacherous terrain, and in California, others had the technology to design the ideal ride",
-      "url": "https://www.smithsonianmag.com/innovation/before-mountain-biking-became-popular-recreational-sports-adventurous-souls-american-west-invent-rugged-bike-180989645/",
-      "published": "2026-10-29T11:00:00+00:00",
+      "key": "714ac9d7f5983d",
+      "source": "BBC Learning English Conversations",
+      "category": "British English",
+      "emoji": "💬",
+      "title": "The English We Speak: Here for it",
+      "summary": "Here for what exactly? Learn how to show your support for something with this expression Get a free transcript for this episode:…",
+      "url": "http://www.bbc.co.uk/programmes/p0pl0nm4",
+      "published": "2026-11-03T10:27:00+00:00",
       "image": "",
-      "audio_url": "",
+      "audio_url": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pl0lbt.mp3",
       "transcript_url": ""
     },
     {
