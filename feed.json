@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T10:48:49.589341+00:00",
+  "updated_at": "2026-12-20T20:34:32.905218+00:00",
   "items": [
     {
       "key": "0b4d269d5342b8",
@@ -106,19 +106,6 @@
       "transcript_url": ""
     },
     {
-      "key": "9149d39baf4b89",
-      "source": "Teen Vogue",
-      "category": "Style & Trends",
-      "emoji": "✨",
-      "title": "New Year's Nails Ideas to Match Your Festive Outfit for Ringing in 2027",
-      "summary": "Find the perfect final touch of 2026.",
-      "url": "https://www.teenvogue.com/story/new-years-nails-ideas-to-match-your-festive-outfit-for-ringing-in-2027",
-      "published": "2026-12-17T16:59:46+00:00",
-      "image": "https://assets.teenvogue.com/photos/6b2413e6dc0c255310321bd0/master/pass/2308088405",
-      "audio_url": "",
-      "transcript_url": ""
-    },
-    {
       "key": "9eb8f316964083",
       "source": "Science News Explores",
       "category": "Science & Tech",
@@ -128,19 +115,6 @@
       "url": "https://www.snexplores.org/article/radio-waves-exoplanet-aurora-glow",
       "published": "2026-12-17T14:58:43+00:00",
       "image": "https://www.snexplores.org/wp-content/uploads/sites/3/2026/12/1226_radiowaves-news_main.jpeg?w=800",
-      "audio_url": "",
-      "transcript_url": ""
-    },
-    {
-      "key": "7b42306e3e14e5",
-      "source": "Science News Explores",
-      "category": "Science & Tech",
-      "emoji": "🧪",
-      "title": "Experiment: Which materials block a Wi-Fi signal?",
-      "summary": "Spotty Wi-Fi can be a big pain. Try testing different materials to see if they block internet connectivity.",
-      "url": "https://www.snexplores.org/article/materials-block-wi-fi-signal",
-      "published": "2026-12-17T11:30:00+00:00",
-      "image": "https://www.snexplores.org/wp-content/uploads/sites/3/2026/12/1440_wifi_experiment_feat.jpg?w=800",
       "audio_url": "",
       "transcript_url": ""
     },
@@ -236,6 +210,19 @@
       "transcript_url": ""
     },
     {
+      "key": "8d666df9857f23",
+      "source": "Teen Vogue",
+      "category": "Style & Trends",
+      "emoji": "✨",
+      "title": "Meet Haute and Freddy, the Gaga-Approved Rising Pop Duo Making a ‘Ren Faire Extravaganza’ on Tour",
+      "summary": "Disillusioned with the music industry, pop duo Haute & Freddy created their own circus.",
+      "url": "https://www.teenvogue.com/story/meet-haute-freddy-gaga-approved-rising-pop-duo-interview",
+      "published": "2026-12-15T12:00:00+00:00",
+      "image": "https://assets.teenvogue.com/photos/6b1c45877b7927150478a2a2/master/pass/2026_EH_HF_245%20(1).jpg",
+      "audio_url": "",
+      "transcript_url": ""
+    },
+    {
       "key": "0670ae0ba96b9f",
       "source": "Science News Explores",
       "category": "Science & Tech",
@@ -272,6 +259,19 @@
       "published": "2026-12-14T10:46:00+00:00",
       "image": "",
       "audio_url": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pt4r3g.mp3",
+      "transcript_url": ""
+    },
+    {
+      "key": "62d3b07e3a0b80",
+      "source": "Science News Explores",
+      "category": "Science & Tech",
+      "emoji": "🧪",
+      "title": "How one writer explored what brain rot does to us",
+      "summary": "Kathryn Hulick’s award-winning writing on tech and AI aims to help people build a healthy relationship with their devices.",
+      "url": "https://www.snexplores.org/article/writer-explored-what-brain-rot-does",
+      "published": "2026-12-10T11:30:00+00:00",
+      "image": "https://www.snexplores.org/wp-content/uploads/sites/3/2026/12/1440_KathrynHulick-brainrot_QA_feat_rev2.jpg?w=800",
+      "audio_url": "",
       "transcript_url": ""
     },
     {
