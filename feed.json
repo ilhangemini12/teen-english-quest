@@ -1,6 +1,19 @@
 {
-  "updated_at": "2026-12-19T20:15:31.488687+00:00",
+  "updated_at": "2026-12-20T10:48:49.589341+00:00",
   "items": [
+    {
+      "key": "0b4d269d5342b8",
+      "source": "TED Talks Daily",
+      "category": "Podcast",
+      "emoji": "🎧",
+      "title": "Sunday Pick: Creative collaboration with Jon Batiste and Suleika Jaouad | from ReThinking with Adam Grant",
+      "summary": "Grammy-winning musician Jon Batiste and Emmy-winning writer Suleika Jaouad have a unique creative partnership, and it’s not just because they’re married. In this episode, Adam sits down with the dynamic duo…",
+      "url": "http://ted.com/podcasts",
+      "published": "2026-12-20T07:00:00+00:00",
+      "image": "",
+      "audio_url": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b219e78e217532856ae66b1/media.mp3",
+      "transcript_url": ""
+    },
     {
       "key": "082f6ab34f534e",
       "source": "TED Talks Daily",
@@ -246,19 +259,6 @@
       "published": "2026-12-15T09:55:00+00:00",
       "image": "",
       "audio_url": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0ptb77x.mp3",
-      "transcript_url": ""
-    },
-    {
-      "key": "5a183031e394c3",
-      "source": "TED Talks Daily",
-      "category": "Podcast",
-      "emoji": "🎧",
-      "title": "What we can learn from parents with disabilities | Marjorie Aunos",
-      "summary": "Many parents turn to best-selling books and popular blogs for advice on raising kids, but every expert seems to say something different. Disability researcher Marjorie Aunos believes that’s because they’re…",
-      "url": "http://go.ted.com/marjorieaunos",
-      "published": "2026-12-14T16:00:00+00:00",
-      "image": "",
-      "audio_url": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b1c2318cfc38d60f4abd0ee/media.mp3",
       "transcript_url": ""
     },
     {
