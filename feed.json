@@ -1,6 +1,19 @@
 {
-  "updated_at": "2026-12-20T20:34:32.905218+00:00",
+  "updated_at": "2026-12-21T12:57:09.157705+00:00",
   "items": [
+    {
+      "key": "c17152117197b1",
+      "source": "BBC Learning English Vocabulary",
+      "category": "British English",
+      "emoji": "🧠",
+      "title": "Hyphenation",
+      "summary": "Learn how to use hyphens: \"They did a ten-foot dive into the swimming pool.\" Have you tried the podcast 'Real Easy English'? Two presenters have short, real conversations about everyday topics in easy…",
+      "url": "http://www.bbc.co.uk/programmes/p0pvcg6q",
+      "published": "2026-12-21T09:30:00+00:00",
+      "image": "",
+      "audio_url": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pvcg0q.mp3",
+      "transcript_url": ""
+    },
     {
       "key": "0b4d269d5342b8",
       "source": "TED Talks Daily",
@@ -90,19 +103,6 @@
       "published": "2026-12-18T11:30:00+00:00",
       "image": "https://www.snexplores.org/wp-content/uploads/sites/3/2026/12/1440_Reimann_proof_AI_feat.jpg?w=800",
       "audio_url": "",
-      "transcript_url": ""
-    },
-    {
-      "key": "84c120e23b4e0d",
-      "source": "TED Talks Daily",
-      "category": "Podcast",
-      "emoji": "🎧",
-      "title": "Why your best investment choice is to go clean | Emmanuel Lagarrigue",
-      "summary": "Climate investor Emmanuel Lagarrigue says there’s one idea he can’t accept: that solving climate change has to come at a cost. As the leader of a multibillion-dollar global fund that invests in climate…",
-      "url": "http://go.ted.com/emmanuellagarrigue",
-      "published": "2026-12-18T05:00:00+00:00",
-      "image": "",
-      "audio_url": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b218d83e217532856ae66af/media.mp3",
       "transcript_url": ""
     },
     {
@@ -246,6 +246,19 @@
       "published": "2026-12-15T09:55:00+00:00",
       "image": "",
       "audio_url": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0ptb77x.mp3",
+      "transcript_url": ""
+    },
+    {
+      "key": "5a183031e394c3",
+      "source": "TED Talks Daily",
+      "category": "Podcast",
+      "emoji": "🎧",
+      "title": "What we can learn from parents with disabilities | Marjorie Aunos",
+      "summary": "Many parents turn to best-selling books and popular blogs for advice on raising kids, but every expert seems to say something different. Disability researcher Marjorie Aunos believes that’s because they’re…",
+      "url": "http://go.ted.com/marjorieaunos",
+      "published": "2026-12-14T16:00:00+00:00",
+      "image": "",
+      "audio_url": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b1c2318cfc38d60f4abd0ee/media.mp3",
       "transcript_url": ""
     },
     {
@@ -415,19 +428,6 @@
       "published": "2026-11-23T09:08:00+00:00",
       "image": "",
       "audio_url": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0ppf4l3.mp3",
-      "transcript_url": ""
-    },
-    {
-      "key": "e950c6cfff9ddd",
-      "source": "BBC Learning English Vocabulary",
-      "category": "British English",
-      "emoji": "🧠",
-      "title": "Pronouncing words that start with ‘c’",
-      "summary": "Listen out for words that begin with the /s/ sound but start with the letter 'c'. Visit our website ✔️ https://www.bbc.co.uk/learningenglish Follow us ✔️ https://www.bbc.co.uk/learningenglish/followus WATCH…",
-      "url": "http://www.bbc.co.uk/programmes/p0pn744v",
-      "published": "2026-11-16T09:31:00+00:00",
-      "image": "",
-      "audio_url": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pn7426.mp3",
       "transcript_url": ""
     },
     {
