@@ -1,6 +1,32 @@
 {
-  "updated_at": "2026-12-21T12:57:09.157705+00:00",
+  "updated_at": "2026-12-21T23:34:08.938372+00:00",
   "items": [
+    {
+      "key": "8376bccd0bd5e1",
+      "source": "Smithsonian Science",
+      "category": "Science & Tech",
+      "emoji": "🔭",
+      "title": "The Top Ten Dinosaur Stories of 2026",
+      "summary": "This year, fossil finds revealed a horned dinosaur, a prehistoric fruit-eater and a strange, clawed hand. Meanwhile, people rallied for museums, and a skeleton fetched a record sum at auction",
+      "url": "https://www.smithsonianmag.com/science-nature/the-top-ten-dinosaur-stories-of-2026-180990088/",
+      "published": "2026-12-21T20:00:00+00:00",
+      "image": "",
+      "audio_url": "",
+      "transcript_url": ""
+    },
+    {
+      "key": "d0de0ea033392d",
+      "source": "Teen Vogue",
+      "category": "Style & Trends",
+      "emoji": "✨",
+      "title": "16 Best Perfume Trends That Will Stand Out in 2027: Pink Pepper, Grass, and More",
+      "summary": "From pink pepper to grass.",
+      "url": "https://www.teenvogue.com/story/best-perfume-trends",
+      "published": "2026-12-21T16:55:33+00:00",
+      "image": "https://assets.teenvogue.com/photos/6792a306fa60e79f3ca49fc5/master/pass/Style_IPerfumeTrends_Jan2024_PROMO.jpg",
+      "audio_url": "",
+      "transcript_url": ""
+    },
     {
       "key": "c17152117197b1",
       "source": "BBC Learning English Vocabulary",
@@ -301,19 +327,6 @@
       "transcript_url": ""
     },
     {
-      "key": "0f54ffe9476733",
-      "source": "Teen Vogue",
-      "category": "Style & Trends",
-      "emoji": "✨",
-      "title": "Krillion, Gen Z’s New Favorite Trivia Game, is a Balm for AI Fatigue",
-      "summary": "Are you one in a Krillion?",
-      "url": "https://www.teenvogue.com/story/krillion-gen-z-new-favorite-trivia-game-is-a-balm-for-ai-fatigue",
-      "published": "2026-12-09T14:00:00+00:00",
-      "image": "https://assets.teenvogue.com/photos/6b1835fb026f489d38b0a822/master/pass/krilion.jpg",
-      "audio_url": "",
-      "transcript_url": ""
-    },
-    {
       "key": "956d36e59a7ada",
       "source": "NASA Photojournal",
       "category": "Science & Tech",
@@ -347,19 +360,6 @@
       "title": "Perseverance Captures a Record-Breaking Drive",
       "summary": "Description NASA’s Perseverance Mars rover captured this movie showing the landscape where it set the record for greatest distance ever driven on another world. The rover reached a distance of 28.10 miles…",
       "url": "https://science.nasa.gov/photojournal/perseverance-captures-a-record-breaking-drive/",
-      "published": "2026-12-08T00:00:00+00:00",
-      "image": "",
-      "audio_url": "",
-      "transcript_url": ""
-    },
-    {
-      "key": "bb83623f671504",
-      "source": "NASA Photojournal",
-      "category": "Science & Tech",
-      "emoji": "🌌",
-      "title": "Curiosity’s Close-Up of the ‘Nazca’ Drill Hole",
-      "summary": "Description NASA’s Curiosity Mars rover captured this close-up of the 49th successful hole it drilled on the Red Planet. The image of the hole and rock target, nicknamed “Nazca,” was captured Nov. 7, 2026,…",
-      "url": "https://science.nasa.gov/photojournal/curiositys-close-up-of-the-nazca-drill-hole/",
       "published": "2026-12-08T00:00:00+00:00",
       "image": "",
       "audio_url": "",
