@@ -1,6 +1,32 @@
 {
-  "updated_at": "2026-12-22T12:40:22.669213+00:00",
+  "updated_at": "2026-12-22T21:56:37.448143+00:00",
   "items": [
+    {
+      "key": "3a4819c4187261",
+      "source": "Smithsonian Science",
+      "category": "Science & Tech",
+      "emoji": "🔭",
+      "title": "The Ten Most Significant Science Stories of 2026",
+      "summary": "From intense weather wrought by a “super El Niño” to a rare new species of wild cat, these were some of the moments that shaped the year in health, research, exploration and discovery",
+      "url": "https://www.smithsonianmag.com/science-nature/the-ten-most-significant-science-stories-of-2026-180990079/",
+      "published": "2026-12-22T17:00:00+00:00",
+      "image": "",
+      "audio_url": "",
+      "transcript_url": ""
+    },
+    {
+      "key": "ebcef0c2faa2d9",
+      "source": "TED Talks Daily",
+      "category": "Podcast",
+      "emoji": "🎧",
+      "title": "My $60 million science experiment | Mark Rober (re-release)",
+      "summary": "Mark Rober spent years trying to land a rover on Mars. Now, the former NASA engineer turned science YouTuber with millions of subscribers is launching a new mission: to teach the next generation of big…",
+      "url": "http://go.ted.com/markrober",
+      "published": "2026-12-22T16:00:00+00:00",
+      "image": "",
+      "audio_url": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b240c98da3f9ce27dbb7206/media.mp3",
+      "transcript_url": ""
+    },
     {
       "key": "2efc009a4150b4",
       "source": "BBC Learning English Conversations",
@@ -64,19 +90,6 @@
       "published": "2026-12-20T07:00:00+00:00",
       "image": "",
       "audio_url": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b219e78e217532856ae66b1/media.mp3",
-      "transcript_url": ""
-    },
-    {
-      "key": "082f6ab34f534e",
-      "source": "TED Talks Daily",
-      "category": "Podcast",
-      "emoji": "🎧",
-      "title": "The science behind dramatically better conversations | Charles Duhigg (re-release)",
-      "summary": "The key to deeply connecting with others is about more than just talking — it's about asking the right kinds of questions, says journalist and author Charles Duhigg. He explores research-backed tools to…",
-      "url": "http://go.ted.com/charlesduhigg",
-      "published": "2026-12-19T16:00:00+00:00",
-      "image": "",
-      "audio_url": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b219e2ee217532856ae66b0/media.mp3",
       "transcript_url": ""
     },
     {
@@ -236,19 +249,6 @@
       "transcript_url": ""
     },
     {
-      "key": "149a3f144611fa",
-      "source": "Smithsonian Science",
-      "category": "Science & Tech",
-      "emoji": "🔭",
-      "title": "As A.I. Races Through Famous Unsolved Math Problems, Young Researchers Worry They'll Be Sacrificed to the Spectacle",
-      "summary": "Artificial intelligence has shattered business as usual in math. Early career researchers are trying to find their footing in this changing world. But will there be a place for them?",
-      "url": "https://www.smithsonianmag.com/science-nature/as-ai-races-through-famous-unsolved-math-problems-young-researchers-worry-theyll-be-sacrificed-to-the-spectacle-180990038/",
-      "published": "2026-12-15T13:00:00+00:00",
-      "image": "",
-      "audio_url": "",
-      "transcript_url": ""
-    },
-    {
       "key": "8d666df9857f23",
       "source": "Teen Vogue",
       "category": "Style & Trends",
@@ -288,19 +288,6 @@
       "transcript_url": ""
     },
     {
-      "key": "5a183031e394c3",
-      "source": "TED Talks Daily",
-      "category": "Podcast",
-      "emoji": "🎧",
-      "title": "What we can learn from parents with disabilities | Marjorie Aunos",
-      "summary": "Many parents turn to best-selling books and popular blogs for advice on raising kids, but every expert seems to say something different. Disability researcher Marjorie Aunos believes that’s because they’re…",
-      "url": "http://go.ted.com/marjorieaunos",
-      "published": "2026-12-14T16:00:00+00:00",
-      "image": "",
-      "audio_url": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b1c2318cfc38d60f4abd0ee/media.mp3",
-      "transcript_url": ""
-    },
-    {
       "key": "8f218efc8ecb8a",
       "source": "BBC Learning English Vocabulary",
       "category": "British English",
@@ -311,6 +298,19 @@
       "published": "2026-12-14T10:46:00+00:00",
       "image": "",
       "audio_url": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pt4r3g.mp3",
+      "transcript_url": ""
+    },
+    {
+      "key": "66b30384b010b1",
+      "source": "TED Talks Daily",
+      "category": "Podcast",
+      "emoji": "🎧",
+      "title": "Clean energy got 99% cheaper. Why aren’t we using it more? | Tom Steyer, Amy Harder",
+      "summary": "Energy from solar, wind and batteries now undercuts fossil fuels on price across much of the world. So why is the US racing to build natural gas plants to power the AI boom? Investor and climate activist…",
+      "url": "http://go.ted.com/steyerharder",
+      "published": "2026-12-10T16:00:00+00:00",
+      "image": "",
+      "audio_url": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b19ad42771376896dab2baf/media.mp3",
       "transcript_url": ""
     },
     {
@@ -387,6 +387,19 @@
       "summary": "Our favorite titles this year stretch our understanding of the human experience",
       "url": "https://www.smithsonianmag.com/arts-culture/the-ten-best-photography-books-of-2026-180989904/",
       "published": "2026-12-04T13:00:00+00:00",
+      "image": "",
+      "audio_url": "",
+      "transcript_url": ""
+    },
+    {
+      "key": "8cbe32fbcc12f1",
+      "source": "Smithsonian Arts & Culture",
+      "category": "Culture",
+      "emoji": "🎨",
+      "title": "Why Mike Love’s Greatest Legacy May Be His Advocacy for Meditation as a Way to Live a Better Life",
+      "summary": "At the peak of his musical prowess and fame, the enigmatic Beach Boy turned to the practice as a guide to inner peace. He would become one of its most famous champions",
+      "url": "https://www.smithsonianmag.com/arts-culture/why-mike-loves-greatest-legacy-may-be-his-advocacy-for-meditation-as-a-way-to-live-a-better-life-180989966/",
+      "published": "2026-12-01T19:19:35+00:00",
       "image": "",
       "audio_url": "",
       "transcript_url": ""
@@ -480,19 +493,6 @@
       "published": "2026-10-26T09:56:00+00:00",
       "image": "",
       "audio_url": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pjn0b3.mp3",
-      "transcript_url": ""
-    },
-    {
-      "key": "a188fec91b9c32",
-      "source": "Smithsonian Arts & Culture",
-      "category": "Culture",
-      "emoji": "🎨",
-      "title": "'Wildwood' Is the Longest Stop-Motion Animated Film Ever. Each Frame of the Movie Is a Marvel of Handcrafted World Building",
-      "summary": "Deborah Cook, costumer designer at stop-motion animation studio Laika, discusses creating tiny costumes for puppets in a fantastical world set in the forests of Portland, Oregon",
-      "url": "https://www.smithsonianmag.com/arts-culture/wildwood-is-the-longest-stop-motion-animated-film-ever-each-frame-of-the-movie-is-a-marvel-of-handcrafted-world-building-180989742/",
-      "published": "2026-10-23T16:45:28+00:00",
-      "image": "",
-      "audio_url": "",
       "transcript_url": ""
     },
     {
