@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T21:56:37.448143+00:00",
+  "updated_at": "2026-12-23T12:17:37.642394+00:00",
   "items": [
     {
       "key": "3a4819c4187261",
@@ -249,19 +249,6 @@
       "transcript_url": ""
     },
     {
-      "key": "8d666df9857f23",
-      "source": "Teen Vogue",
-      "category": "Style & Trends",
-      "emoji": "✨",
-      "title": "Meet Haute and Freddy, the Gaga-Approved Rising Pop Duo Making a ‘Ren Faire Extravaganza’ on Tour",
-      "summary": "Disillusioned with the music industry, pop duo Haute & Freddy created their own circus.",
-      "url": "https://www.teenvogue.com/story/meet-haute-freddy-gaga-approved-rising-pop-duo-interview",
-      "published": "2026-12-15T12:00:00+00:00",
-      "image": "https://assets.teenvogue.com/photos/6b1c45877b7927150478a2a2/master/pass/2026_EH_HF_245%20(1).jpg",
-      "audio_url": "",
-      "transcript_url": ""
-    },
-    {
       "key": "0670ae0ba96b9f",
       "source": "Science News Explores",
       "category": "Science & Tech",
@@ -275,19 +262,6 @@
       "transcript_url": ""
     },
     {
-      "key": "f9fc89a3befc78",
-      "source": "BBC Learning English Conversations",
-      "category": "British English",
-      "emoji": "💬",
-      "title": "Up there",
-      "summary": "When something is amazing or impressive, it could be up there with others in that category. Learn how to use this expression with Feifei and Neil. Get your free transcript of this episode so you can read…",
-      "url": "http://www.bbc.co.uk/programmes/p0ptb93d",
-      "published": "2026-12-15T09:55:00+00:00",
-      "image": "",
-      "audio_url": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0ptb77x.mp3",
-      "transcript_url": ""
-    },
-    {
       "key": "8f218efc8ecb8a",
       "source": "BBC Learning English Vocabulary",
       "category": "British English",
@@ -298,6 +272,19 @@
       "published": "2026-12-14T10:46:00+00:00",
       "image": "",
       "audio_url": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pt4r3g.mp3",
+      "transcript_url": ""
+    },
+    {
+      "key": "e4e0a63215b9ed",
+      "source": "Teen Vogue",
+      "category": "Style & Trends",
+      "emoji": "✨",
+      "title": "JYT Talk Personal Style, Jingle Ball Tour, Holiday Plans, and New Year's Resolutions",
+      "summary": "Midway through the Jingle Ball Tour, the quintet sits down with Teen Vogue for a candid chat.",
+      "url": "https://www.teenvogue.com/story/jyt-jingle-ball-tour-gapstudio-zac-posen-custom-looks-interview",
+      "published": "2026-12-11T14:00:00+00:00",
+      "image": "https://assets.teenvogue.com/photos/6b16f2005f9c3db1a06ae0c4/master/pass/2307697225",
+      "audio_url": "",
       "transcript_url": ""
     },
     {
@@ -467,6 +454,19 @@
       "published": "2026-11-10T11:14:00+00:00",
       "image": "",
       "audio_url": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pm8f16.mp3",
+      "transcript_url": ""
+    },
+    {
+      "key": "714ac9d7f5983d",
+      "source": "BBC Learning English Conversations",
+      "category": "British English",
+      "emoji": "💬",
+      "title": "The English We Speak: Here for it",
+      "summary": "Here for what exactly? Learn how to show your support for something with this expression Get a free transcript for this episode:…",
+      "url": "http://www.bbc.co.uk/programmes/p0pl0nm4",
+      "published": "2026-11-03T10:27:00+00:00",
+      "image": "",
+      "audio_url": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pl0lbt.mp3",
       "transcript_url": ""
     },
     {
