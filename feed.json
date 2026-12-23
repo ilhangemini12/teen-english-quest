@@ -1,6 +1,45 @@
 {
-  "updated_at": "2026-12-23T12:17:37.642394+00:00",
+  "updated_at": "2026-12-23T21:55:58.425654+00:00",
   "items": [
+    {
+      "key": "3cf4999bd100f2",
+      "source": "Smithsonian Arts & Culture",
+      "category": "Culture",
+      "emoji": "🎨",
+      "title": "We Asked Some of the Biggest Fans of ‘It’s a Wonderful Life’ What It Would Be Like if the Movie Never Existed",
+      "summary": "With a question inspired by the film’s trip into a dystopian alternative universe without George Bailey, these actors, historians, filmmakers and critics expound on what they love about the Christmas classic",
+      "url": "https://www.smithsonianmag.com/arts-culture/we-asked-some-big-fans-its-wonderful-lie-what-it-would-be-like-if-movie-never-existed-180990098/",
+      "published": "2026-12-23T13:00:00+00:00",
+      "image": "",
+      "audio_url": "",
+      "transcript_url": ""
+    },
+    {
+      "key": "fa17d4898a4b8a",
+      "source": "Teen Vogue",
+      "category": "Style & Trends",
+      "emoji": "✨",
+      "title": "12 Shoe Trends to Step Up Your Style in 2027: Slouchy Boots, Cap Toes, Sneaker Wedges, & More",
+      "summary": "Slouchy boots, wedge sneakers, and more.",
+      "url": "https://www.teenvogue.com/story/shoe-trends-to-elevate-style",
+      "published": "2026-12-23T13:00:00+00:00",
+      "image": "https://assets.teenvogue.com/photos/6b2af2fcec32e52febfbce9a/master/pass/2027%20shoe%20trends.jpg",
+      "audio_url": "",
+      "transcript_url": ""
+    },
+    {
+      "key": "e8274674d481ab",
+      "source": "TED Talks Daily",
+      "category": "Podcast",
+      "emoji": "🎧",
+      "title": "The wildlife sanctuary you can visit from anywhere | Maya Higa (re-release)",
+      "summary": "Creator Maya Higa is on a mission to use the internet to build the next generation of conservationists. Her virtual education center, Alveus Sanctuary, is one of the most-watched sanctuaries on Earth, with…",
+      "url": "http://go.ted.com/mayahiga",
+      "published": "2026-12-23T05:00:00+00:00",
+      "image": "",
+      "audio_url": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b2413e91ed3387c9fe53027/media.mp3",
+      "transcript_url": ""
+    },
     {
       "key": "3a4819c4187261",
       "source": "Smithsonian Science",
@@ -210,19 +249,6 @@
       "transcript_url": ""
     },
     {
-      "key": "84d065410eeb7f",
-      "source": "TED Talks Daily",
-      "category": "Podcast",
-      "emoji": "🎧",
-      "title": "The 4-billion-year history of sound on Earth | David George Haskell and Matthew Mikkelsen",
-      "summary": "What did Earth sound like before life emerged? Biologist David George Haskell and field recordist Matthew Mikkelsen tell the four-billion-year story of sound on our planet, from the wilds of the Amazon…",
-      "url": "http://go.ted.com/davidandmatt",
-      "published": "2026-12-15T16:00:00+00:00",
-      "image": "",
-      "audio_url": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b1c2595cfc38d60f4abd0ef/media.mp3",
-      "transcript_url": ""
-    },
-    {
       "key": "e1315a0622aeac",
       "source": "Teen Vogue",
       "category": "Style & Trends",
@@ -272,19 +298,6 @@
       "published": "2026-12-14T10:46:00+00:00",
       "image": "",
       "audio_url": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pt4r3g.mp3",
-      "transcript_url": ""
-    },
-    {
-      "key": "e4e0a63215b9ed",
-      "source": "Teen Vogue",
-      "category": "Style & Trends",
-      "emoji": "✨",
-      "title": "JYT Talk Personal Style, Jingle Ball Tour, Holiday Plans, and New Year's Resolutions",
-      "summary": "Midway through the Jingle Ball Tour, the quintet sits down with Teen Vogue for a candid chat.",
-      "url": "https://www.teenvogue.com/story/jyt-jingle-ball-tour-gapstudio-zac-posen-custom-looks-interview",
-      "published": "2026-12-11T14:00:00+00:00",
-      "image": "https://assets.teenvogue.com/photos/6b16f2005f9c3db1a06ae0c4/master/pass/2307697225",
-      "audio_url": "",
       "transcript_url": ""
     },
     {
@@ -374,19 +387,6 @@
       "summary": "Our favorite titles this year stretch our understanding of the human experience",
       "url": "https://www.smithsonianmag.com/arts-culture/the-ten-best-photography-books-of-2026-180989904/",
       "published": "2026-12-04T13:00:00+00:00",
-      "image": "",
-      "audio_url": "",
-      "transcript_url": ""
-    },
-    {
-      "key": "8cbe32fbcc12f1",
-      "source": "Smithsonian Arts & Culture",
-      "category": "Culture",
-      "emoji": "🎨",
-      "title": "Why Mike Love’s Greatest Legacy May Be His Advocacy for Meditation as a Way to Live a Better Life",
-      "summary": "At the peak of his musical prowess and fame, the enigmatic Beach Boy turned to the practice as a guide to inner peace. He would become one of its most famous champions",
-      "url": "https://www.smithsonianmag.com/arts-culture/why-mike-loves-greatest-legacy-may-be-his-advocacy-for-meditation-as-a-way-to-live-a-better-life-180989966/",
-      "published": "2026-12-01T19:19:35+00:00",
       "image": "",
       "audio_url": "",
       "transcript_url": ""
