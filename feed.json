@@ -1,6 +1,32 @@
 {
-  "updated_at": "2026-12-23T21:55:58.425654+00:00",
+  "updated_at": "2026-12-24T12:25:28.826153+00:00",
   "items": [
+    {
+      "key": "a16f525144ba4c",
+      "source": "BBC 6 Minute English",
+      "category": "British English",
+      "emoji": "🇬🇧",
+      "title": "What makes a good gift?",
+      "summary": "Do you prefer to get a present you've asked for, or a surprise? Find out why a surprise gift might not be the best idea and learn some useful vocabulary. Becca and Phil talk about giving and receiving gifts…",
+      "url": "http://www.bbc.co.uk/programmes/p0pvfs6d",
+      "published": "2026-12-24T11:00:00+00:00",
+      "image": "",
+      "audio_url": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pvfnw7.mp3",
+      "transcript_url": ""
+    },
+    {
+      "key": "c33c8a09249ca6",
+      "source": "TED Talks Daily",
+      "category": "Podcast",
+      "emoji": "🎧",
+      "title": "Is luck random — or can you cultivate it? | Christian Busch (re-release)",
+      "summary": "When the 2025 Los Angeles wildfires destroyed his home and neighborhood, scientist Christian Busch encountered the opposite of serendipity: \"zemblanity,\" or bad luck by design. Drawing on more than a decade…",
+      "url": "http://go.ted.com/christianbusch",
+      "published": "2026-12-24T05:00:00+00:00",
+      "image": "",
+      "audio_url": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b241498da3f9ce27dbb7207/media.mp3",
+      "transcript_url": ""
+    },
     {
       "key": "3cf4999bd100f2",
       "source": "Smithsonian Arts & Culture",
@@ -301,19 +327,6 @@
       "transcript_url": ""
     },
     {
-      "key": "66b30384b010b1",
-      "source": "TED Talks Daily",
-      "category": "Podcast",
-      "emoji": "🎧",
-      "title": "Clean energy got 99% cheaper. Why aren’t we using it more? | Tom Steyer, Amy Harder",
-      "summary": "Energy from solar, wind and batteries now undercuts fossil fuels on price across much of the world. So why is the US racing to build natural gas plants to power the AI boom? Investor and climate activist…",
-      "url": "http://go.ted.com/steyerharder",
-      "published": "2026-12-10T16:00:00+00:00",
-      "image": "",
-      "audio_url": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b19ad42771376896dab2baf/media.mp3",
-      "transcript_url": ""
-    },
-    {
       "key": "62d3b07e3a0b80",
       "source": "Science News Explores",
       "category": "Science & Tech",
@@ -431,16 +444,16 @@
       "transcript_url": ""
     },
     {
-      "key": "cab5e09a4092a0",
+      "key": "e950c6cfff9ddd",
       "source": "BBC Learning English Vocabulary",
       "category": "British English",
       "emoji": "🧠",
-      "title": "Business jargon",
-      "summary": "Can you think out of the box or take the helicopter view at work? Learn business jargon. Visit our website ✔️ https://www.bbc.co.uk/learningenglish Follow us ✔️…",
-      "url": "http://www.bbc.co.uk/programmes/p0ppf6kj",
-      "published": "2026-11-23T09:08:00+00:00",
+      "title": "Pronouncing words that start with ‘c’",
+      "summary": "Listen out for words that begin with the /s/ sound but start with the letter 'c'. Visit our website ✔️ https://www.bbc.co.uk/learningenglish Follow us ✔️ https://www.bbc.co.uk/learningenglish/followus WATCH…",
+      "url": "http://www.bbc.co.uk/programmes/p0pn744v",
+      "published": "2026-11-16T09:31:00+00:00",
       "image": "",
-      "audio_url": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0ppf4l3.mp3",
+      "audio_url": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pn7426.mp3",
       "transcript_url": ""
     },
     {
@@ -454,19 +467,6 @@
       "published": "2026-11-10T11:14:00+00:00",
       "image": "",
       "audio_url": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pm8f16.mp3",
-      "transcript_url": ""
-    },
-    {
-      "key": "714ac9d7f5983d",
-      "source": "BBC Learning English Conversations",
-      "category": "British English",
-      "emoji": "💬",
-      "title": "The English We Speak: Here for it",
-      "summary": "Here for what exactly? Learn how to show your support for something with this expression Get a free transcript for this episode:…",
-      "url": "http://www.bbc.co.uk/programmes/p0pl0nm4",
-      "published": "2026-11-03T10:27:00+00:00",
-      "image": "",
-      "audio_url": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pl0lbt.mp3",
       "transcript_url": ""
     },
     {
