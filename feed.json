@@ -1,6 +1,19 @@
 {
-  "updated_at": "2026-12-24T12:25:28.826153+00:00",
+  "updated_at": "2026-12-24T21:58:40.362183+00:00",
   "items": [
+    {
+      "key": "0198c184ff0feb",
+      "source": "Teen Vogue",
+      "category": "Style & Trends",
+      "emoji": "✨",
+      "title": "The Emily in Paris Season 6 Outfits You Must See",
+      "summary": "Goodbye has never looked so chic.",
+      "url": "https://www.teenvogue.com/story/all-the-emily-in-paris-season-6-outfit-details",
+      "published": "2026-12-24T13:00:00+00:00",
+      "image": "https://assets.teenvogue.com/photos/6b1036caa30aaca38dd868ad/master/pass/EIP_Unit_03467R.jpg",
+      "audio_url": "",
+      "transcript_url": ""
+    },
     {
       "key": "a16f525144ba4c",
       "source": "BBC 6 Minute English",
@@ -119,19 +132,6 @@
       "transcript_url": ""
     },
     {
-      "key": "d0de0ea033392d",
-      "source": "Teen Vogue",
-      "category": "Style & Trends",
-      "emoji": "✨",
-      "title": "16 Best Perfume Trends That Will Stand Out in 2027: Pink Pepper, Grass, and More",
-      "summary": "From pink pepper to grass.",
-      "url": "https://www.teenvogue.com/story/best-perfume-trends",
-      "published": "2026-12-21T16:55:33+00:00",
-      "image": "https://assets.teenvogue.com/photos/6792a306fa60e79f3ca49fc5/master/pass/Style_IPerfumeTrends_Jan2024_PROMO.jpg",
-      "audio_url": "",
-      "transcript_url": ""
-    },
-    {
       "key": "c17152117197b1",
       "source": "BBC Learning English Vocabulary",
       "category": "British English",
@@ -155,6 +155,19 @@
       "published": "2026-12-20T07:00:00+00:00",
       "image": "",
       "audio_url": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b219e78e217532856ae66b1/media.mp3",
+      "transcript_url": ""
+    },
+    {
+      "key": "082f6ab34f534e",
+      "source": "TED Talks Daily",
+      "category": "Podcast",
+      "emoji": "🎧",
+      "title": "The science behind dramatically better conversations | Charles Duhigg (re-release)",
+      "summary": "The key to deeply connecting with others is about more than just talking — it's about asking the right kinds of questions, says journalist and author Charles Duhigg. He explores research-backed tools to…",
+      "url": "http://go.ted.com/charlesduhigg",
+      "published": "2026-12-19T16:00:00+00:00",
+      "image": "",
+      "audio_url": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b219e2ee217532856ae66b0/media.mp3",
       "transcript_url": ""
     },
     {
@@ -246,19 +259,6 @@
       "published": "2026-12-17T09:01:00+00:00",
       "image": "",
       "audio_url": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0ptq316.mp3",
-      "transcript_url": ""
-    },
-    {
-      "key": "fc573c08ea3729",
-      "source": "TED Talks Daily",
-      "category": "Podcast",
-      "emoji": "🎧",
-      "title": "Meet the chemists saving endangered animals | Tim Cernak",
-      "summary": "We’re living in a golden age of science, so why are so many animal species still going extinct? After a career spent inventing medicines for people, chemist Tim Cernak introduces conservation chemistry: a…",
-      "url": "http://go.ted.com/timcernak",
-      "published": "2026-12-16T16:00:00+00:00",
-      "image": "",
-      "audio_url": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b1c2e4dcfc38d60f4abd0f0/media.mp3",
       "transcript_url": ""
     },
     {
