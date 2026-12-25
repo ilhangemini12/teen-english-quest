@@ -1,6 +1,19 @@
 {
-  "updated_at": "2026-12-24T21:58:40.362183+00:00",
+  "updated_at": "2026-12-25T12:11:14.679780+00:00",
   "items": [
+    {
+      "key": "8e3b16c16c31f7",
+      "source": "Teen Vogue",
+      "category": "Style & Trends",
+      "emoji": "✨",
+      "title": "Emily in Paris Stars Lily Collins, Ashley Park Would ‘Love to Get Together Again’ for an Emily in Paris Movie",
+      "summary": "\"Tell [the fans] to write Netflix!”",
+      "url": "https://www.teenvogue.com/story/emily-in-paris-stars-lily-collins-ashley-park-interview",
+      "published": "2026-12-25T00:00:00+00:00",
+      "image": "https://assets.teenvogue.com/photos/6b1036cae0738b8364a972b3/master/pass/EIP_Unit_01072RX.jpg",
+      "audio_url": "",
+      "transcript_url": ""
+    },
     {
       "key": "0198c184ff0feb",
       "source": "Teen Vogue",
@@ -184,19 +197,6 @@
       "transcript_url": ""
     },
     {
-      "key": "e54c0b9966269d",
-      "source": "Teen Vogue",
-      "category": "Style & Trends",
-      "emoji": "✨",
-      "title": "15 Sneaker Trends for 2027: Retro, Ballet, Animal Print, Metallic, and More",
-      "summary": "You might already have some of these styles.",
-      "url": "https://www.teenvogue.com/story/sneaker-trends",
-      "published": "2026-12-18T14:42:48+00:00",
-      "image": "https://assets.teenvogue.com/photos/6ae37926f1f3c33d3c39f20e/master/pass/Tongue.jpg",
-      "audio_url": "",
-      "transcript_url": ""
-    },
-    {
       "key": "666727efba4003",
       "source": "Smithsonian Science",
       "category": "Science & Tech",
@@ -246,19 +246,6 @@
       "published": "2026-12-17T14:58:43+00:00",
       "image": "https://www.snexplores.org/wp-content/uploads/sites/3/2026/12/1226_radiowaves-news_main.jpeg?w=800",
       "audio_url": "",
-      "transcript_url": ""
-    },
-    {
-      "key": "55da13e3269ac8",
-      "source": "BBC 6 Minute English",
-      "category": "British English",
-      "emoji": "🇬🇧",
-      "title": "How to enjoy winter",
-      "summary": "What is your favourite season? Do you prefer it when it's hot, cold, dry or wet? Or perhaps you don't have a winter season where you live! Many people in the UK find the winter months hard, as they don't…",
-      "url": "http://www.bbc.co.uk/programmes/p0ptq39n",
-      "published": "2026-12-17T09:01:00+00:00",
-      "image": "",
-      "audio_url": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0ptq316.mp3",
       "transcript_url": ""
     },
     {
@@ -467,6 +454,19 @@
       "published": "2026-11-10T11:14:00+00:00",
       "image": "",
       "audio_url": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pm8f16.mp3",
+      "transcript_url": ""
+    },
+    {
+      "key": "714ac9d7f5983d",
+      "source": "BBC Learning English Conversations",
+      "category": "British English",
+      "emoji": "💬",
+      "title": "The English We Speak: Here for it",
+      "summary": "Here for what exactly? Learn how to show your support for something with this expression Get a free transcript for this episode:…",
+      "url": "http://www.bbc.co.uk/programmes/p0pl0nm4",
+      "published": "2026-11-03T10:27:00+00:00",
+      "image": "",
+      "audio_url": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pl0lbt.mp3",
       "transcript_url": ""
     },
     {
