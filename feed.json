@@ -1,6 +1,32 @@
 {
-  "updated_at": "2026-12-25T12:11:14.679780+00:00",
+  "updated_at": "2026-12-25T21:57:02.418884+00:00",
   "items": [
+    {
+      "key": "67a01b93d7ffdf",
+      "source": "TED Talks Daily",
+      "category": "Podcast",
+      "emoji": "🎧",
+      "title": "You know this song (but the orchestra doesn't) | Jacob Collier and VSO School of Music Orchestra",
+      "summary": "Jacob Collier walks onstage to conduct an orchestra ... but none of the musicians know what song they're about to play. In a joyful experiment in live music-making, Collier pieces together an iconic song…",
+      "url": "http://go.ted.com/allyouneedislove",
+      "published": "2026-12-25T16:00:00+00:00",
+      "image": "",
+      "audio_url": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b2414e4da3f9ce27dbb7208/media.mp3",
+      "transcript_url": ""
+    },
+    {
+      "key": "9eab084f0df2b7",
+      "source": "Teen Vogue",
+      "category": "Style & Trends",
+      "emoji": "✨",
+      "title": "15 Makeup Trends to Experiment With in Winter 2026: Baby Pink, Barely-There Mascara, & More",
+      "summary": "Millennial optimism, '90s takes on Y3K, and more.",
+      "url": "https://www.teenvogue.com/story/new-makeup-trends-to-try",
+      "published": "2026-12-25T13:00:00+00:00",
+      "image": "https://assets.teenvogue.com/photos/6b2ac8992d73e9e65abd4e42/master/pass/2304552705",
+      "audio_url": "",
+      "transcript_url": ""
+    },
     {
       "key": "8e3b16c16c31f7",
       "source": "Teen Vogue",
@@ -63,19 +89,6 @@
       "url": "https://www.smithsonianmag.com/arts-culture/we-asked-some-big-fans-its-wonderful-lie-what-it-would-be-like-if-movie-never-existed-180990098/",
       "published": "2026-12-23T13:00:00+00:00",
       "image": "",
-      "audio_url": "",
-      "transcript_url": ""
-    },
-    {
-      "key": "fa17d4898a4b8a",
-      "source": "Teen Vogue",
-      "category": "Style & Trends",
-      "emoji": "✨",
-      "title": "12 Shoe Trends to Step Up Your Style in 2027: Slouchy Boots, Cap Toes, Sneaker Wedges, & More",
-      "summary": "Slouchy boots, wedge sneakers, and more.",
-      "url": "https://www.teenvogue.com/story/shoe-trends-to-elevate-style",
-      "published": "2026-12-23T13:00:00+00:00",
-      "image": "https://assets.teenvogue.com/photos/6b2af2fcec32e52febfbce9a/master/pass/2027%20shoe%20trends.jpg",
       "audio_url": "",
       "transcript_url": ""
     },
@@ -171,19 +184,6 @@
       "transcript_url": ""
     },
     {
-      "key": "082f6ab34f534e",
-      "source": "TED Talks Daily",
-      "category": "Podcast",
-      "emoji": "🎧",
-      "title": "The science behind dramatically better conversations | Charles Duhigg (re-release)",
-      "summary": "The key to deeply connecting with others is about more than just talking — it's about asking the right kinds of questions, says journalist and author Charles Duhigg. He explores research-backed tools to…",
-      "url": "http://go.ted.com/charlesduhigg",
-      "published": "2026-12-19T16:00:00+00:00",
-      "image": "",
-      "audio_url": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b219e2ee217532856ae66b0/media.mp3",
-      "transcript_url": ""
-    },
-    {
       "key": "82c019884e6434",
       "source": "Smithsonian Science",
       "category": "Science & Tech",
@@ -232,19 +232,6 @@
       "url": "https://www.snexplores.org/article/ai-solved-riemann-proof-math-mystery",
       "published": "2026-12-18T11:30:00+00:00",
       "image": "https://www.snexplores.org/wp-content/uploads/sites/3/2026/12/1440_Reimann_proof_AI_feat.jpg?w=800",
-      "audio_url": "",
-      "transcript_url": ""
-    },
-    {
-      "key": "9eb8f316964083",
-      "source": "Science News Explores",
-      "category": "Science & Tech",
-      "emoji": "🧪",
-      "title": "A planet beyond our solar system may glow like Earth’s northern lights",
-      "summary": "Radio waves from the distant gas giant may hint at its auroral glow — and the superstrong magnetic field behind it.",
-      "url": "https://www.snexplores.org/article/radio-waves-exoplanet-aurora-glow",
-      "published": "2026-12-17T14:58:43+00:00",
-      "image": "https://www.snexplores.org/wp-content/uploads/sites/3/2026/12/1226_radiowaves-news_main.jpeg?w=800",
       "audio_url": "",
       "transcript_url": ""
     },
@@ -373,6 +360,19 @@
       "title": "Perseverance Captures a Record-Breaking Drive",
       "summary": "Description NASA’s Perseverance Mars rover captured this movie showing the landscape where it set the record for greatest distance ever driven on another world. The rover reached a distance of 28.10 miles…",
       "url": "https://science.nasa.gov/photojournal/perseverance-captures-a-record-breaking-drive/",
+      "published": "2026-12-08T00:00:00+00:00",
+      "image": "",
+      "audio_url": "",
+      "transcript_url": ""
+    },
+    {
+      "key": "bb83623f671504",
+      "source": "NASA Photojournal",
+      "category": "Science & Tech",
+      "emoji": "🌌",
+      "title": "Curiosity’s Close-Up of the ‘Nazca’ Drill Hole",
+      "summary": "Description NASA’s Curiosity Mars rover captured this close-up of the 49th successful hole it drilled on the Red Planet. The image of the hole and rock target, nicknamed “Nazca,” was captured Nov. 7, 2026,…",
+      "url": "https://science.nasa.gov/photojournal/curiositys-close-up-of-the-nazca-drill-hole/",
       "published": "2026-12-08T00:00:00+00:00",
       "image": "",
       "audio_url": "",
