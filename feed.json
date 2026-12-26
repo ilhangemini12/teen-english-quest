@@ -1,6 +1,19 @@
 {
-  "updated_at": "2026-12-26T11:40:02.723541+00:00",
+  "updated_at": "2026-12-26T20:52:12.666090+00:00",
   "items": [
+    {
+      "key": "df75295b1bba1a",
+      "source": "TED Talks Daily",
+      "category": "Podcast",
+      "emoji": "🎧",
+      "title": "The award for best comedy wildlife photo goes to... | Tom Sullam (re-release)",
+      "summary": "Where's the best free comedy show in town? Tom Sullam, cofounder of the annual Comedy Wildlife Photography Awards, shares hilarious animal photos that dissolve the distance between humans and nature. The…",
+      "url": "http://go.ted.com/tomsullam",
+      "published": "2026-12-26T16:00:00+00:00",
+      "image": "",
+      "audio_url": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b2415f3da3f9ce27dbb7209/media.mp3",
+      "transcript_url": ""
+    },
     {
       "key": "67a01b93d7ffdf",
       "source": "TED Talks Daily",
@@ -168,19 +181,6 @@
       "published": "2026-12-20T07:00:00+00:00",
       "image": "",
       "audio_url": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b219e78e217532856ae66b1/media.mp3",
-      "transcript_url": ""
-    },
-    {
-      "key": "082f6ab34f534e",
-      "source": "TED Talks Daily",
-      "category": "Podcast",
-      "emoji": "🎧",
-      "title": "The science behind dramatically better conversations | Charles Duhigg (re-release)",
-      "summary": "The key to deeply connecting with others is about more than just talking — it's about asking the right kinds of questions, says journalist and author Charles Duhigg. He explores research-backed tools to…",
-      "url": "http://go.ted.com/charlesduhigg",
-      "published": "2026-12-19T16:00:00+00:00",
-      "image": "",
-      "audio_url": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b219e2ee217532856ae66b0/media.mp3",
       "transcript_url": ""
     },
     {
