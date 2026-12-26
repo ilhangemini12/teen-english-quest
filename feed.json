@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T21:57:02.418884+00:00",
+  "updated_at": "2026-12-26T11:40:02.723541+00:00",
   "items": [
     {
       "key": "67a01b93d7ffdf",
@@ -93,19 +93,6 @@
       "transcript_url": ""
     },
     {
-      "key": "e8274674d481ab",
-      "source": "TED Talks Daily",
-      "category": "Podcast",
-      "emoji": "🎧",
-      "title": "The wildlife sanctuary you can visit from anywhere | Maya Higa (re-release)",
-      "summary": "Creator Maya Higa is on a mission to use the internet to build the next generation of conservationists. Her virtual education center, Alveus Sanctuary, is one of the most-watched sanctuaries on Earth, with…",
-      "url": "http://go.ted.com/mayahiga",
-      "published": "2026-12-23T05:00:00+00:00",
-      "image": "",
-      "audio_url": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b2413e91ed3387c9fe53027/media.mp3",
-      "transcript_url": ""
-    },
-    {
       "key": "3a4819c4187261",
       "source": "Smithsonian Science",
       "category": "Science & Tech",
@@ -181,6 +168,19 @@
       "published": "2026-12-20T07:00:00+00:00",
       "image": "",
       "audio_url": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b219e78e217532856ae66b1/media.mp3",
+      "transcript_url": ""
+    },
+    {
+      "key": "082f6ab34f534e",
+      "source": "TED Talks Daily",
+      "category": "Podcast",
+      "emoji": "🎧",
+      "title": "The science behind dramatically better conversations | Charles Duhigg (re-release)",
+      "summary": "The key to deeply connecting with others is about more than just talking — it's about asking the right kinds of questions, says journalist and author Charles Duhigg. He explores research-backed tools to…",
+      "url": "http://go.ted.com/charlesduhigg",
+      "published": "2026-12-19T16:00:00+00:00",
+      "image": "",
+      "audio_url": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b219e2ee217532856ae66b0/media.mp3",
       "transcript_url": ""
     },
     {
