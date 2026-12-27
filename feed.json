@@ -1,6 +1,32 @@
 {
-  "updated_at": "2026-12-27T11:46:43.643496+00:00",
+  "updated_at": "2026-12-27T21:26:57.426483+00:00",
   "items": [
+    {
+      "key": "41f08adb848d78",
+      "source": "TED Talks Daily",
+      "category": "Podcast",
+      "emoji": "🎧",
+      "title": "Our last, best chance to cool the Earth | Bill McKibben (re-release)",
+      "summary": "We're living through oil wars, wildfire smoke and extreme weather driven by a warming planet. But environmentalist Bill McKibben says one thing is finally going right: the price of clean energy has plunged,…",
+      "url": "http://go.ted.com/billmckibben",
+      "published": "2026-12-27T16:00:00+00:00",
+      "image": "",
+      "audio_url": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b241660da3f9ce27dbb720a/media.mp3",
+      "transcript_url": ""
+    },
+    {
+      "key": "e71503f6746813",
+      "source": "Teen Vogue",
+      "category": "Style & Trends",
+      "emoji": "✨",
+      "title": "10 Hair Trends for a Reset in 2027: Honey Blonde, Crimping, & More",
+      "summary": "Classic styles are back with a twist.",
+      "url": "https://www.teenvogue.com/story/trending-hairstyles",
+      "published": "2026-12-27T13:00:00+00:00",
+      "image": "https://assets.teenvogue.com/photos/6b2b08a3795ba73a4338ec7c/master/pass/2294982435",
+      "audio_url": "",
+      "transcript_url": ""
+    },
     {
       "key": "df75295b1bba1a",
       "source": "TED Talks Daily",
@@ -54,19 +80,6 @@
       "transcript_url": ""
     },
     {
-      "key": "0198c184ff0feb",
-      "source": "Teen Vogue",
-      "category": "Style & Trends",
-      "emoji": "✨",
-      "title": "The Emily in Paris Season 6 Outfits You Must See",
-      "summary": "Goodbye has never looked so chic.",
-      "url": "https://www.teenvogue.com/story/all-the-emily-in-paris-season-6-outfit-details",
-      "published": "2026-12-24T13:00:00+00:00",
-      "image": "https://assets.teenvogue.com/photos/6b1036caa30aaca38dd868ad/master/pass/EIP_Unit_03467R.jpg",
-      "audio_url": "",
-      "transcript_url": ""
-    },
-    {
       "key": "a16f525144ba4c",
       "source": "BBC 6 Minute English",
       "category": "British English",
@@ -77,19 +90,6 @@
       "published": "2026-12-24T11:00:00+00:00",
       "image": "",
       "audio_url": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pvfnw7.mp3",
-      "transcript_url": ""
-    },
-    {
-      "key": "c33c8a09249ca6",
-      "source": "TED Talks Daily",
-      "category": "Podcast",
-      "emoji": "🎧",
-      "title": "Is luck random — or can you cultivate it? | Christian Busch (re-release)",
-      "summary": "When the 2025 Los Angeles wildfires destroyed his home and neighborhood, scientist Christian Busch encountered the opposite of serendipity: \"zemblanity,\" or bad luck by design. Drawing on more than a decade…",
-      "url": "http://go.ted.com/christianbusch",
-      "published": "2026-12-24T05:00:00+00:00",
-      "image": "",
-      "audio_url": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b241498da3f9ce27dbb7207/media.mp3",
       "transcript_url": ""
     },
     {
