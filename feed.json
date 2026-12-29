@@ -1,6 +1,32 @@
 {
-  "updated_at": "2026-12-29T01:04:39.128244+00:00",
+  "updated_at": "2026-12-29T13:30:15.855030+00:00",
   "items": [
+    {
+      "key": "577b2bed98ded7",
+      "source": "Teen Vogue",
+      "category": "Style & Trends",
+      "emoji": "✨",
+      "title": "Trending Bags of the Season, Road Tested and Reviewed by Teen Vogue Editors",
+      "summary": "Here's what to know about each purse.",
+      "url": "https://www.teenvogue.com/story/trending-bags-of-the-season-road-tested-and-reviewed-by-editors",
+      "published": "2026-12-29T13:00:00+00:00",
+      "image": "https://assets.teenvogue.com/photos/6b24445bf753ec820262760a/master/pass/bags-web.jpg",
+      "audio_url": "",
+      "transcript_url": ""
+    },
+    {
+      "key": "6e119cfabcaa28",
+      "source": "BBC Learning English Conversations",
+      "category": "British English",
+      "emoji": "💬",
+      "title": "The English We Speak: Take the L",
+      "summary": "Learn a modern expression all about losing. Feifei and Georgie explain how to use it in everyday speech. Learn a new expression used by fluent English speakers every week. Get your free transcript of this…",
+      "url": "http://www.bbc.co.uk/programmes/p0pvfjtc",
+      "published": "2026-12-29T11:00:00+00:00",
+      "image": "",
+      "audio_url": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pvfhpx.mp3",
+      "transcript_url": ""
+    },
     {
       "key": "cc40240ee6f228",
       "source": "Teen Vogue",
@@ -103,19 +129,6 @@
       "published": "2026-12-25T16:00:00+00:00",
       "image": "",
       "audio_url": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b2414e4da3f9ce27dbb7208/media.mp3",
-      "transcript_url": ""
-    },
-    {
-      "key": "9eab084f0df2b7",
-      "source": "Teen Vogue",
-      "category": "Style & Trends",
-      "emoji": "✨",
-      "title": "15 Makeup Trends to Experiment With in Winter 2026: Baby Pink, Barely-There Mascara, & More",
-      "summary": "Millennial optimism, '90s takes on Y3K, and more.",
-      "url": "https://www.teenvogue.com/story/new-makeup-trends-to-try",
-      "published": "2026-12-25T13:00:00+00:00",
-      "image": "https://assets.teenvogue.com/photos/6b2ac8992d73e9e65abd4e42/master/pass/2304552705",
-      "audio_url": "",
       "transcript_url": ""
     },
     {
@@ -480,19 +493,6 @@
       "published": "2026-11-10T11:14:00+00:00",
       "image": "",
       "audio_url": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pm8f16.mp3",
-      "transcript_url": ""
-    },
-    {
-      "key": "714ac9d7f5983d",
-      "source": "BBC Learning English Conversations",
-      "category": "British English",
-      "emoji": "💬",
-      "title": "The English We Speak: Here for it",
-      "summary": "Here for what exactly? Learn how to show your support for something with this expression Get a free transcript for this episode:…",
-      "url": "http://www.bbc.co.uk/programmes/p0pl0nm4",
-      "published": "2026-11-03T10:27:00+00:00",
-      "image": "",
-      "audio_url": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pl0lbt.mp3",
       "transcript_url": ""
     },
     {
