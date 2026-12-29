@@ -1,6 +1,32 @@
 {
-  "updated_at": "2026-12-28T14:14:15.794255+00:00",
+  "updated_at": "2026-12-29T01:04:39.128244+00:00",
   "items": [
+    {
+      "key": "cc40240ee6f228",
+      "source": "Teen Vogue",
+      "category": "Style & Trends",
+      "emoji": "✨",
+      "title": "Hunger Games Exclusive: Watch the First Deleted Scene from Sunrise on the Reaping",
+      "summary": "Watch exclusive extra footage from the movie on Teen Vogue.",
+      "url": "https://www.teenvogue.com/story/hunger-games-exclusive-watch-the-first-deleted-scene-from-sunrise-on-the-reaping",
+      "published": "2026-12-28T17:06:39+00:00",
+      "image": "https://assets.teenvogue.com/photos/6b2a5549dda8b92c828b5f97/master/pass/MCDHUGA_LG112.jpg",
+      "audio_url": "",
+      "transcript_url": ""
+    },
+    {
+      "key": "3726a732dfa5f7",
+      "source": "TED Talks Daily",
+      "category": "Podcast",
+      "emoji": "🎧",
+      "title": "Is AI turning us all into the same person? | Sandra Matz (re-release)",
+      "summary": "When you need to make a decision, you might turn to AI for advice. But what happens when you let algorithms decide more and more things for you? Computational social scientist Sandra Matz reveals how AI…",
+      "url": "http://go.ted.com/sandramatz",
+      "published": "2026-12-28T16:00:00+00:00",
+      "image": "",
+      "audio_url": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b2416b3da3f9ce27dbb720b/media.mp3",
+      "transcript_url": ""
+    },
     {
       "key": "11d8fbb7f46ede",
       "source": "Teen Vogue",
@@ -106,19 +132,6 @@
       "transcript_url": ""
     },
     {
-      "key": "0198c184ff0feb",
-      "source": "Teen Vogue",
-      "category": "Style & Trends",
-      "emoji": "✨",
-      "title": "The Emily in Paris Season 6 Outfits You Must See",
-      "summary": "Goodbye has never looked so chic.",
-      "url": "https://www.teenvogue.com/story/all-the-emily-in-paris-season-6-outfit-details",
-      "published": "2026-12-24T13:00:00+00:00",
-      "image": "https://assets.teenvogue.com/photos/6b1036caa30aaca38dd868ad/master/pass/EIP_Unit_03467R.jpg",
-      "audio_url": "",
-      "transcript_url": ""
-    },
-    {
       "key": "a16f525144ba4c",
       "source": "BBC 6 Minute English",
       "category": "British English",
@@ -129,19 +142,6 @@
       "published": "2026-12-24T11:00:00+00:00",
       "image": "",
       "audio_url": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pvfnw7.mp3",
-      "transcript_url": ""
-    },
-    {
-      "key": "c33c8a09249ca6",
-      "source": "TED Talks Daily",
-      "category": "Podcast",
-      "emoji": "🎧",
-      "title": "Is luck random — or can you cultivate it? | Christian Busch (re-release)",
-      "summary": "When the 2025 Los Angeles wildfires destroyed his home and neighborhood, scientist Christian Busch encountered the opposite of serendipity: \"zemblanity,\" or bad luck by design. Drawing on more than a decade…",
-      "url": "http://go.ted.com/christianbusch",
-      "published": "2026-12-24T05:00:00+00:00",
-      "image": "",
-      "audio_url": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b241498da3f9ce27dbb7207/media.mp3",
       "transcript_url": ""
     },
     {
