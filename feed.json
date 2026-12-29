@@ -1,6 +1,19 @@
 {
-  "updated_at": "2026-12-29T13:30:15.855030+00:00",
+  "updated_at": "2026-12-29T22:42:39.563441+00:00",
   "items": [
+    {
+      "key": "55a431504eea73",
+      "source": "Smithsonian Arts & Culture",
+      "category": "Culture",
+      "emoji": "🎨",
+      "title": "Happy Public Domain Day! Starting in 2027, You Will Be Free to Summon Boris Karloff's 'Frankenstein' and Béla Lugosi's 'Dracula' From the Grave",
+      "summary": "On January 1, copyrights will expire for films, books, songs and artworks from 1931, as well as sound recordings from 1926",
+      "url": "https://www.smithsonianmag.com/arts-culture/happy-public-domain-day-starting-in-2027-you-will-be-free-to-summon-boris-karloffs-frankenstein-and-bela-lugosis-dracula-from-the-grave-180990117/",
+      "published": "2026-12-29T16:45:12+00:00",
+      "image": "",
+      "audio_url": "",
+      "transcript_url": ""
+    },
     {
       "key": "577b2bed98ded7",
       "source": "Teen Vogue",
@@ -413,19 +426,6 @@
       "summary": "Our favorite titles this year stretch our understanding of the human experience",
       "url": "https://www.smithsonianmag.com/arts-culture/the-ten-best-photography-books-of-2026-180989904/",
       "published": "2026-12-04T13:00:00+00:00",
-      "image": "",
-      "audio_url": "",
-      "transcript_url": ""
-    },
-    {
-      "key": "8cbe32fbcc12f1",
-      "source": "Smithsonian Arts & Culture",
-      "category": "Culture",
-      "emoji": "🎨",
-      "title": "Why Mike Love’s Greatest Legacy May Be His Advocacy for Meditation as a Way to Live a Better Life",
-      "summary": "At the peak of his musical prowess and fame, the enigmatic Beach Boy turned to the practice as a guide to inner peace. He would become one of its most famous champions",
-      "url": "https://www.smithsonianmag.com/arts-culture/why-mike-loves-greatest-legacy-may-be-his-advocacy-for-meditation-as-a-way-to-live-a-better-life-180989966/",
-      "published": "2026-12-01T19:19:35+00:00",
       "image": "",
       "audio_url": "",
       "transcript_url": ""
