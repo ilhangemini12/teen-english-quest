@@ -1,6 +1,58 @@
 {
-  "updated_at": "2026-12-30T12:49:15.257960+00:00",
+  "updated_at": "2026-12-30T22:46:32.866326+00:00",
   "items": [
+    {
+      "key": "c7ac18c7d70877",
+      "source": "Smithsonian Science",
+      "category": "Science & Tech",
+      "emoji": "🔭",
+      "title": "Marvel at the Wonder of Our Solar System and Beyond With These 11 Stunning Celestial Events in 2027",
+      "summary": "From a bright supermoon to the solar “eclipse of the century,” don’t miss these sky phenomena that promise to dazzle all throughout the year",
+      "url": "https://www.smithsonianmag.com/science-nature/marvel-at-the-wonder-of-our-solar-system-and-beyond-with-these-11-stunning-celestial-events-in-2027-180990124/",
+      "published": "2026-12-30T16:41:29+00:00",
+      "image": "",
+      "audio_url": "",
+      "transcript_url": ""
+    },
+    {
+      "key": "fc10518b22384b",
+      "source": "TED Talks Daily",
+      "category": "Podcast",
+      "emoji": "🎧",
+      "title": "Can you picture things in your mind? I can't | Alex Rosenthal (re-release)",
+      "summary": "Picture this: a rocket ship crash-lands on a planet, and an alien approaches the spacecraft. What do you see in your mind when you visualize this scene? For Alex Rosenthal (and many others), the answer is:…",
+      "url": "http://go.ted.com/alexrosenthal26",
+      "published": "2026-12-30T16:00:00+00:00",
+      "image": "",
+      "audio_url": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b241d524a4890356c910f50/media.mp3",
+      "transcript_url": ""
+    },
+    {
+      "key": "3202cccec0a474",
+      "source": "Smithsonian Innovation",
+      "category": "Science & Tech",
+      "emoji": "💡",
+      "title": "Six Scientific Discoveries From 2026 That Could Lead to New Inventions",
+      "summary": "When researchers learn about the natural world, they often find blueprints to innovations with the potential to make us healthier and our lives easier",
+      "url": "https://www.smithsonianmag.com/innovation/six-scientific-discoveries-from-2026-that-could-lead-to-new-inventions-180990103/",
+      "published": "2026-12-30T13:00:00+00:00",
+      "image": "",
+      "audio_url": "",
+      "transcript_url": ""
+    },
+    {
+      "key": "2d8de385195017",
+      "source": "Teen Vogue",
+      "category": "Style & Trends",
+      "emoji": "✨",
+      "title": "6 Eyebrow Trends to Help Find the Best Shape, Color, & Style for You in 2027",
+      "summary": "According to experts.",
+      "url": "https://www.teenvogue.com/story/eyebrow-trends-find-the-best-shape-color-and-style-for-you",
+      "published": "2026-12-30T13:00:00+00:00",
+      "image": "https://assets.teenvogue.com/photos/6b2abe5f211e6140d7e0dac9/master/pass/2253882820",
+      "audio_url": "",
+      "transcript_url": ""
+    },
     {
       "key": "55a431504eea73",
       "source": "Smithsonian Arts & Culture",
@@ -93,32 +145,6 @@
       "transcript_url": ""
     },
     {
-      "key": "41f08adb848d78",
-      "source": "TED Talks Daily",
-      "category": "Podcast",
-      "emoji": "🎧",
-      "title": "Our last, best chance to cool the Earth | Bill McKibben (re-release)",
-      "summary": "We're living through oil wars, wildfire smoke and extreme weather driven by a warming planet. But environmentalist Bill McKibben says one thing is finally going right: the price of clean energy has plunged,…",
-      "url": "http://go.ted.com/billmckibben",
-      "published": "2026-12-27T16:00:00+00:00",
-      "image": "",
-      "audio_url": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b241660da3f9ce27dbb720a/media.mp3",
-      "transcript_url": ""
-    },
-    {
-      "key": "e71503f6746813",
-      "source": "Teen Vogue",
-      "category": "Style & Trends",
-      "emoji": "✨",
-      "title": "10 Hair Trends for a Reset in 2027: Honey Blonde, Crimping, & More",
-      "summary": "Classic styles are back with a twist.",
-      "url": "https://www.teenvogue.com/story/trending-hairstyles",
-      "published": "2026-12-27T13:00:00+00:00",
-      "image": "https://assets.teenvogue.com/photos/6b2b08a3795ba73a4338ec7c/master/pass/2294982435",
-      "audio_url": "",
-      "transcript_url": ""
-    },
-    {
       "key": "df75295b1bba1a",
       "source": "TED Talks Daily",
       "category": "Podcast",
@@ -179,19 +205,6 @@
       "summary": "With a question inspired by the film’s trip into a dystopian alternative universe without George Bailey, these actors, historians, filmmakers and critics expound on what they love about the Christmas classic",
       "url": "https://www.smithsonianmag.com/arts-culture/we-asked-some-big-fans-its-wonderful-lie-what-it-would-be-like-if-movie-never-existed-180990098/",
       "published": "2026-12-23T13:00:00+00:00",
-      "image": "",
-      "audio_url": "",
-      "transcript_url": ""
-    },
-    {
-      "key": "3a4819c4187261",
-      "source": "Smithsonian Science",
-      "category": "Science & Tech",
-      "emoji": "🔭",
-      "title": "The Ten Most Significant Science Stories of 2026",
-      "summary": "From intense weather wrought by a “super El Niño” to a rare new species of wild cat, these were some of the moments that shaped the year in health, research, exploration and discovery",
-      "url": "https://www.smithsonianmag.com/science-nature/the-ten-most-significant-science-stories-of-2026-180990079/",
-      "published": "2026-12-22T17:00:00+00:00",
       "image": "",
       "audio_url": "",
       "transcript_url": ""
@@ -399,19 +412,6 @@
       "title": "Perseverance Captures a Record-Breaking Drive",
       "summary": "Description NASA’s Perseverance Mars rover captured this movie showing the landscape where it set the record for greatest distance ever driven on another world. The rover reached a distance of 28.10 miles…",
       "url": "https://science.nasa.gov/photojournal/perseverance-captures-a-record-breaking-drive/",
-      "published": "2026-12-08T00:00:00+00:00",
-      "image": "",
-      "audio_url": "",
-      "transcript_url": ""
-    },
-    {
-      "key": "bb83623f671504",
-      "source": "NASA Photojournal",
-      "category": "Science & Tech",
-      "emoji": "🌌",
-      "title": "Curiosity’s Close-Up of the ‘Nazca’ Drill Hole",
-      "summary": "Description NASA’s Curiosity Mars rover captured this close-up of the 49th successful hole it drilled on the Red Planet. The image of the hole and rock target, nicknamed “Nazca,” was captured Nov. 7, 2026,…",
-      "url": "https://science.nasa.gov/photojournal/curiositys-close-up-of-the-nazca-drill-hole/",
       "published": "2026-12-08T00:00:00+00:00",
       "image": "",
       "audio_url": "",
