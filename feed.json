@@ -1,6 +1,19 @@
 {
-  "updated_at": "2026-12-30T22:46:32.866326+00:00",
+  "updated_at": "2026-12-31T13:04:27.012651+00:00",
   "items": [
+    {
+      "key": "032c86ed7eeef6",
+      "source": "Teen Vogue",
+      "category": "Style & Trends",
+      "emoji": "✨",
+      "title": "7 Eyelash Trends to Experiment With in 2027",
+      "summary": "Today's shower makeup is tomorrow's finishing touch.",
+      "url": "https://www.teenvogue.com/story/eyelash-trends",
+      "published": "2026-12-31T13:00:00+00:00",
+      "image": "https://assets.teenvogue.com/photos/6b29ca048feb5cc477adf8f5/master/pass/2258921835",
+      "audio_url": "",
+      "transcript_url": ""
+    },
     {
       "key": "c7ac18c7d70877",
       "source": "Smithsonian Science",
@@ -116,32 +129,6 @@
       "published": "2026-12-28T16:00:00+00:00",
       "image": "",
       "audio_url": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b2416b3da3f9ce27dbb720b/media.mp3",
-      "transcript_url": ""
-    },
-    {
-      "key": "11d8fbb7f46ede",
-      "source": "Teen Vogue",
-      "category": "Style & Trends",
-      "emoji": "✨",
-      "title": "10 Nail Trends to Switch Things Up in 2027",
-      "summary": "Get a head start on your next 365 days of manicures.",
-      "url": "https://www.teenvogue.com/story/nail-trends",
-      "published": "2026-12-28T13:00:00+00:00",
-      "image": "https://assets.teenvogue.com/photos/6b2716eb599a59fb15ea9079/master/pass/2307786868",
-      "audio_url": "",
-      "transcript_url": ""
-    },
-    {
-      "key": "35321a523906a1",
-      "source": "BBC Learning English Vocabulary",
-      "category": "British English",
-      "emoji": "🧠",
-      "title": "Time expressions",
-      "summary": "Neil and Catherine look at time expressions with 'in', 'at' and 'on'. Subscribe to our email newsletter to hear about our latest podcasts and videos: https://www.bbc.co.uk/send/u178220599",
-      "url": "http://www.bbc.co.uk/programmes/p0pvky3l",
-      "published": "2026-12-28T11:00:00+00:00",
-      "image": "",
-      "audio_url": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pvkw76.mp3",
       "transcript_url": ""
     },
     {
@@ -415,6 +402,19 @@
       "published": "2026-12-08T00:00:00+00:00",
       "image": "",
       "audio_url": "",
+      "transcript_url": ""
+    },
+    {
+      "key": "f3469fc17711a7",
+      "source": "BBC Learning English Vocabulary",
+      "category": "British English",
+      "emoji": "🧠",
+      "title": "Pronouncing verbs and nouns",
+      "summary": "'Increase' can be a noun or a verb and they aren't pronounced the same way... Get a message from your favourite presenters as well as their weekly highlights with programmes to help you improve. Sign up…",
+      "url": "http://www.bbc.co.uk/programmes/p0prwvpl",
+      "published": "2026-12-07T09:13:00+00:00",
+      "image": "",
+      "audio_url": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0prwmfr.mp3",
       "transcript_url": ""
     },
     {
