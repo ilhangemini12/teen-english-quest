@@ -1,6 +1,32 @@
 {
-  "updated_at": "2026-12-31T13:04:27.012651+00:00",
+  "updated_at": "2026-12-31T22:39:23.240530+00:00",
   "items": [
+    {
+      "key": "0efa01f9bd7f22",
+      "source": "Smithsonian Science",
+      "category": "Science & Tech",
+      "emoji": "🔭",
+      "title": "America's Wild Horses Embody the Spirit of the West. These Incredible Photographs Bring Their Beauty and Ways of Life to Light",
+      "summary": "Most Americans likely won't get to directly observe a wild horse. The artists who take pictures of the equines reveal the splendor of these animals to the world and document the challenges they face",
+      "url": "https://www.smithsonianmag.com/science-nature/americas-wild-horses-embody-the-spirit-of-the-west-these-incredible-photographs-bring-their-beauty-and-ways-of-life-to-light-180990131/",
+      "published": "2026-12-31T20:25:07+00:00",
+      "image": "",
+      "audio_url": "",
+      "transcript_url": ""
+    },
+    {
+      "key": "add8e4f8f450d6",
+      "source": "TED Talks Daily",
+      "category": "Podcast",
+      "emoji": "🎧",
+      "title": "How I set myself free | Keke Palmer (re-release)",
+      "summary": "Multihyphenate entertainer Keke Palmer has mastered the art of performing — on stage and off. But she realized the skills that carried her family out of poverty might be the very thing keeping her trapped.…",
+      "url": "http://go.ted.com/kekepalmer",
+      "published": "2026-12-31T16:00:00+00:00",
+      "image": "",
+      "audio_url": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b241f2e4a4890356c910f51/media.mp3",
+      "transcript_url": ""
+    },
     {
       "key": "032c86ed7eeef6",
       "source": "Teen Vogue",
@@ -194,19 +220,6 @@
       "published": "2026-12-23T13:00:00+00:00",
       "image": "",
       "audio_url": "",
-      "transcript_url": ""
-    },
-    {
-      "key": "ebcef0c2faa2d9",
-      "source": "TED Talks Daily",
-      "category": "Podcast",
-      "emoji": "🎧",
-      "title": "My $60 million science experiment | Mark Rober (re-release)",
-      "summary": "Mark Rober spent years trying to land a rover on Mars. Now, the former NASA engineer turned science YouTuber with millions of subscribers is launching a new mission: to teach the next generation of big…",
-      "url": "http://go.ted.com/markrober",
-      "published": "2026-12-22T16:00:00+00:00",
-      "image": "",
-      "audio_url": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b240c98da3f9ce27dbb7206/media.mp3",
       "transcript_url": ""
     },
     {
@@ -426,19 +439,6 @@
       "summary": "Our favorite titles this year stretch our understanding of the human experience",
       "url": "https://www.smithsonianmag.com/arts-culture/the-ten-best-photography-books-of-2026-180989904/",
       "published": "2026-12-04T13:00:00+00:00",
-      "image": "",
-      "audio_url": "",
-      "transcript_url": ""
-    },
-    {
-      "key": "89d2c682777fe2",
-      "source": "Smithsonian Science",
-      "category": "Science & Tech",
-      "emoji": "🔭",
-      "title": "The Ten Best Science Books of 2026",
-      "summary": "From one woman’s quest to find 64 butterfly species to the history of radio astronomy, these new books grabbed the attention of our science team this year",
-      "url": "https://www.smithsonianmag.com/science-nature/the-ten-best-science-books-of-2026-180989935/",
-      "published": "2026-11-30T17:00:00+00:00",
       "image": "",
       "audio_url": "",
       "transcript_url": ""
