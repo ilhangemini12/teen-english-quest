@@ -1,6 +1,45 @@
 {
-  "updated_at": "2026-12-31T22:39:23.240530+00:00",
+  "updated_at": "2027-01-01T13:38:22.640413+00:00",
   "items": [
+    {
+      "key": "d137a6f69d1189",
+      "source": "Teen Vogue",
+      "category": "Style & Trends",
+      "emoji": "✨",
+      "title": "The Jeans Trends That Will Elevate Your Wardrobe for 2027",
+      "summary": "Animal prints, flare hems, and more.",
+      "url": "https://www.teenvogue.com/story/biggest-jeans-trends",
+      "published": "2027-01-01T13:00:00+00:00",
+      "image": "https://assets.teenvogue.com/photos/6b272878dc00b14792a6ef6d/master/pass/jeans%20trends.jpg",
+      "audio_url": "",
+      "transcript_url": ""
+    },
+    {
+      "key": "41b7a02ae86b8d",
+      "source": "TED Talks Daily",
+      "category": "Podcast",
+      "emoji": "🎧",
+      "title": "Why I’m obsessed with health wearables (and you should be too) | Michael Snyder | Your Body on Tech (re-release)",
+      "summary": "Genome researcher Michael Snyder believes health wearables, such as smart watches and glucose monitors, can transform medicine, shifting from reactive to predictive. (In fact, he's such a big fan of these…",
+      "url": "http://ted.com/podcasts",
+      "published": "2027-01-01T07:03:00+00:00",
+      "image": "",
+      "audio_url": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b258ed27a69a9a3f69cd1ea/media.mp3",
+      "transcript_url": ""
+    },
+    {
+      "key": "a027e6afa82df8",
+      "source": "TED Talks Daily",
+      "category": "Podcast",
+      "emoji": "🎧",
+      "title": "The secret to lasting love | Eli J Finkel (re-release)",
+      "summary": "Social psychologist Eli J. Finkel has spent decades studying what makes partnerships successful. In a practical talk drawing on lessons from pop culture, he explores why so many of us struggle to be true to…",
+      "url": "http://go.ted.com/elijfinkel",
+      "published": "2027-01-01T07:00:00+00:00",
+      "image": "",
+      "audio_url": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b258d417a69a9a3f69cd1e7/media.mp3",
+      "transcript_url": ""
+    },
     {
       "key": "0efa01f9bd7f22",
       "source": "Smithsonian Science",
@@ -145,19 +184,6 @@
       "transcript_url": ""
     },
     {
-      "key": "3726a732dfa5f7",
-      "source": "TED Talks Daily",
-      "category": "Podcast",
-      "emoji": "🎧",
-      "title": "Is AI turning us all into the same person? | Sandra Matz (re-release)",
-      "summary": "When you need to make a decision, you might turn to AI for advice. But what happens when you let algorithms decide more and more things for you? Computational social scientist Sandra Matz reveals how AI…",
-      "url": "http://go.ted.com/sandramatz",
-      "published": "2026-12-28T16:00:00+00:00",
-      "image": "",
-      "audio_url": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b2416b3da3f9ce27dbb720b/media.mp3",
-      "transcript_url": ""
-    },
-    {
       "key": "df75295b1bba1a",
       "source": "TED Talks Daily",
       "category": "Podcast",
@@ -168,32 +194,6 @@
       "published": "2026-12-26T16:00:00+00:00",
       "image": "",
       "audio_url": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b2415f3da3f9ce27dbb7209/media.mp3",
-      "transcript_url": ""
-    },
-    {
-      "key": "67a01b93d7ffdf",
-      "source": "TED Talks Daily",
-      "category": "Podcast",
-      "emoji": "🎧",
-      "title": "You know this song (but the orchestra doesn't) | Jacob Collier and VSO School of Music Orchestra",
-      "summary": "Jacob Collier walks onstage to conduct an orchestra ... but none of the musicians know what song they're about to play. In a joyful experiment in live music-making, Collier pieces together an iconic song…",
-      "url": "http://go.ted.com/allyouneedislove",
-      "published": "2026-12-25T16:00:00+00:00",
-      "image": "",
-      "audio_url": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b2414e4da3f9ce27dbb7208/media.mp3",
-      "transcript_url": ""
-    },
-    {
-      "key": "8e3b16c16c31f7",
-      "source": "Teen Vogue",
-      "category": "Style & Trends",
-      "emoji": "✨",
-      "title": "Emily in Paris Stars Lily Collins, Ashley Park Would ‘Love to Get Together Again’ for an Emily in Paris Movie",
-      "summary": "\"Tell [the fans] to write Netflix!”",
-      "url": "https://www.teenvogue.com/story/emily-in-paris-stars-lily-collins-ashley-park-interview",
-      "published": "2026-12-25T00:00:00+00:00",
-      "image": "https://assets.teenvogue.com/photos/6b1036cae0738b8364a972b3/master/pass/EIP_Unit_01072RX.jpg",
-      "audio_url": "",
       "transcript_url": ""
     },
     {
